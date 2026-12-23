@@ -1,4 +1,5 @@
 # California Wildfire Risk Forecasting
+**[Explore the Interactive Dashboard](https://armando2006vz.github.io/CALFIRE-wildfire-forecast-Project/website/)**
 
 An end-to-end data science project that predicts the probability of recorded wildfire occurrence across California counties one week in advance using historical weather conditions, geographic information, and seasonal patterns.
 
