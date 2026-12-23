@@ -1,0 +1,1201 @@
+/* ==============================
+   Global Design System
+   ============================== */
+
+:root {
+    --color-primary: #172820;
+    --color-primary-light: #263b30;
+    --color-accent: #c66a32;
+
+    --color-background: #f7f8f4;
+    --color-surface: #ffffff;
+
+    --color-text: #24332b;
+    --color-muted: #65746b;
+    --color-border: #dce3dc;
+
+    --max-width: 1280px;
+    --border-radius: 12px;
+
+    --shadow: 0 4px 16px rgba(23, 40, 32, 0.06);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: var(--color-background);
+    color: var(--color-text);
+
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* ==============================
+   Navigation Bar
+   ============================== */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background-color: var(--color-primary);
+    color: white;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 20px 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.brand {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.4px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    color: #c5d0c9;
+
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+/* ==============================
+   Hero Section
+   ============================== */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        var(--color-primary),
+        var(--color-primary-light)
+    );
+
+    color: white;
+    padding: 100px 32px 64px;
+}
+
+.hero-content {
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: var(--color-accent);
+    margin-bottom: 16px;
+}
+
+.hero .eyebrow {
+    color: #e7ad79;
+}
+
+.hero h1 {
+    max-width: 850px;
+
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -2px;
+
+    margin-bottom: 24px;
+}
+
+.hero-description {
+    max-width: 700px;
+
+    font-size: 19px;
+    line-height: 1.7;
+    color: #c5d0c9;
+
+    margin-bottom: 32px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    margin-bottom: 24px;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+
+    padding: 12px 24px;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: background-color 0.2s ease;
+}
+
+.primary-button {
+    background-color: var(--color-accent);
+    color: white;
+}
+
+.primary-button:hover {
+    background-color: #a95325;
+}
+
+.secondary-button {
+    border: 1px solid #84978a;
+    color: white;
+}
+
+.secondary-button:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.research-notice {
+    font-size: 13px;
+    color: #b9c7be;
+}
+
+/* ==============================
+   Hero Metrics
+   ============================== */
+
+.hero-metrics {
+    max-width: var(--max-width);
+
+    margin: 48px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.metric-card {
+    display: flex;
+    flex-direction: column;
+
+    padding: 24px;
+
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--border-radius);
+}
+
+.metric-value {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.2;
+
+    margin-bottom: 10px;
+}
+
+.metric-label {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #c5d0c9;
+}
+
+/* ==============================
+   Dashboard Sections
+   ============================== */
+
+.dashboard-section {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 72px 32px;
+
+    border-bottom: 1px solid var(--color-border);
+}
+
+.section-heading {
+    max-width: 850px;
+    margin-bottom: 32px;
+}
+
+.section-heading h2 {
+    font-size: clamp(26px, 3vw, 38px);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.8px;
+
+    margin-bottom: 16px;
+}
+
+.section-heading > p:not(.eyebrow) {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--color-muted);
+
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   Visualization Cards
+   ============================== */
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.chart-card {
+    min-width: 0;
+    padding: 24px;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+
+    box-shadow: var(--shadow);
+}
+
+.chart-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.3px;
+
+    margin-bottom: 16px;
+}
+
+.chart-card p {
+    font-size: 15px;
+    color: var(--color-muted);
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* ==============================
+   Forecast Controls
+   ============================== */
+
+.forecast-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 20px 24px;
+    margin-bottom: 24px;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+}
+
+.forecast-controls label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#week-slider {
+    flex: 1;
+    min-width: 150px;
+
+    accent-color: var(--color-accent);
+    cursor: pointer;
+}
+
+#selected-week {
+    min-width: 160px;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-align: right;
+}
+
+
+/* ==============================
+   Forecast Map Layout
+   ============================== */
+
+.forecast-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 24px;
+
+    align-items: start;
+}
+
+#forecast-map {
+    width: 100%;
+    min-height: 480px;
+}
+
+#map-legend {
+    margin-top: 20px;
+}
+
+.county-panel {
+    min-height: 300px;
+}
+
+#county-details {
+    font-size: 15px;
+    color: var(--color-muted);
+}
+
+
+/* ==============================
+   Dropdown Controls
+   ============================== */
+
+.chart-card label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#metric-select {
+    padding: 8px 12px;
+    margin: 0 0 20px 8px;
+
+    background-color: var(--color-background);
+    color: var(--color-text);
+
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+}
+
+input:disabled,
+select:disabled {
+    cursor: not-allowed;
+}
+
+/* ==============================
+   Methodology Section
+   ============================== */
+
+.methodology-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.methodology-grid .chart-card {
+    border-top: 3px solid var(--color-accent);
+}
+
+.methodology-grid h3 {
+    margin-bottom: 12px;
+}
+
+.methodology-grid p {
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+#methodology {
+    border-bottom: none;
+}
+
+
+/* ==============================
+   Footer
+   ============================== */
+
+.site-footer {
+    background-color: var(--color-primary);
+    color: #c5d0c9;
+
+    padding: 40px 32px;
+    text-align: center;
+}
+
+.site-footer p {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.site-footer p:first-child {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+
+    margin-bottom: 16px;
+}
+
+.site-footer p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==============================
+   Responsive Design
+   ============================== */
+
+/* Tablets and smaller laptops */
+
+@media (max-width: 1024px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .hero-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .forecast-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .county-panel {
+        min-height: auto;
+    }
+}
+
+
+/* Mobile devices */
+
+@media (max-width: 640px) {
+
+    html {
+        scroll-padding-top: 20px;
+    }
+
+    .site-header {
+        position: static;
+    }
+
+    .navbar {
+        padding: 16px 20px;
+        gap: 16px;
+    }
+
+    .brand {
+        font-size: 16px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 56px 20px 40px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+        letter-spacing: -1px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-metrics {
+        gap: 12px;
+        margin-top: 32px;
+    }
+
+    .metric-card {
+        padding: 16px;
+    }
+
+    .metric-value {
+        font-size: 28px;
+    }
+
+    .metric-label {
+        font-size: 12px;
+    }
+
+    .dashboard-section {
+        padding: 48px 20px;
+    }
+
+    .chart-grid,
+    .methodology-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chart-card {
+        padding: 16px;
+    }
+
+    .forecast-controls {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    #week-slider {
+        width: 100%;
+    }
+
+    #selected-week {
+        text-align: left;
+    }
+
+    #forecast-map {
+        min-height: 300px;
+    }
+
+    #metric-select {
+        max-width: 100%;
+        margin: 8px 0 16px;
+    }
+
+    .site-footer {
+        padding: 32px 20px;
+    }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+/* ==============================
+   California Map
+   ============================== */
+
+#forecast-map svg {
+    width: 100%;
+    height: auto;
+}
+
+.county {
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+}
+
+#map-legend {
+    max-width: 420px;
+    margin: 20px auto 0;
+}
+
+/* ==============================
+   Map Tooltip
+   ============================== */
+
+.map-tooltip {
+    position: absolute;
+    z-index: 200;
+    pointer-events: none;
+
+    max-width: 280px;
+    padding: 16px;
+
+    background-color: var(--color-primary);
+    color: white;
+
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.map-tooltip strong {
+    font-size: 15px;
+}
+
+.tooltip-probability {
+    font-size: 28px;
+    font-weight: 700;
+    color: #e7ad79;
+    margin-top: 8px;
+}
+
+.map-tooltip hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 10px 0;
+}
+
+.county {
+    cursor: pointer;
+}
+/* ==============================
+   County Details Panel
+   ============================== */
+
+.county-probability {
+    padding: 20px;
+    margin-bottom: 24px;
+
+    background-color: var(--color-background);
+    border-radius: 8px;
+}
+
+.detail-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-muted);
+}
+
+.probability-value {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    color: var(--color-primary);
+    margin: 8px 0 16px;
+}
+
+.probability-track {
+    height: 10px;
+    background-color: #e1e4e1;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.probability-fill {
+    height: 100%;
+    border-radius: 5px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+
+    padding: 14px 0;
+    border-bottom: 1px solid var(--color-border);
+
+    font-size: 13px;
+}
+
+.detail-row strong {
+    color: var(--color-text);
+    text-align: right;
+}
+
+.outcome-label {
+    margin-top: 24px;
+    padding: 12px;
+
+    border-radius: 6px;
+
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.true-positive,
+.true-negative {
+    background-color: #e5efe7;
+    color: #346044;
+}
+
+.false-positive,
+.false-negative {
+    background-color: #f9e7df;
+    color: #a34d2d;
+}
+
+.coverage-notice {
+    background-color: #e1e4e1;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.county.hovered-county:not(.selected-county) {
+    stroke: #84978a;
+    stroke-width: 1.8px;
+}
+
+.county.selected-county {
+    stroke: #172820;
+    stroke-width: 2.5px;
+}
+
+/* ==============================
+   County Probability History
+   ============================== */
+
+.county-history {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--color-border);
+}
+
+.county-history h4 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.county-history p {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+#county-history-chart {
+    width: 100%;
+}
+
+#county-history-chart svg {
+    width: 100%;
+    height: auto;
+}
+
+.history-grid line {
+    stroke: var(--color-border);
+    stroke-opacity: 0.7;
+}
+
+.history-axis text {
+    font-size: 11px;
+    fill: var(--color-muted);
+}
+
+.history-axis path,
+.history-axis line {
+    stroke: var(--color-border);
+}
+
+.history-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-top: 12px;
+}
+
+.history-legend span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: var(--color-muted);
+}
+
+.history-line {
+    display: inline-block;
+    width: 18px;
+    height: 3px;
+    background-color: var(--color-accent);
+}
+
+.history-threshold {
+    display: inline-block;
+    width: 18px;
+    border-top: 2px dashed #84978a;
+}
+
+.history-event {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #346044;
+}
+
+/* ==============================
+   Dashboard Visualization Styles
+   ============================== */
+
+.chart-card .chart-description {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--color-muted);
+    margin-bottom: 20px;
+}
+
+.dashboard-grid line {
+    stroke: var(--color-border);
+    stroke-opacity: 0.7;
+}
+
+.dashboard-axis text {
+    font-size: 11px;
+    fill: var(--color-muted);
+}
+
+.dashboard-axis path,
+.dashboard-axis line {
+    stroke: var(--color-border);
+}
+
+#weekly-trends-chart svg,
+#seasonal-trends-chart svg {
+    width: 100%;
+    height: auto;
+}
+
+/* ==============================
+   Model Performance Visualization
+   ============================== */
+
+#model-comparison-chart svg {
+    width: 100%;
+    height: auto;
+}
+
+.model-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    margin-top: 16px;
+}
+
+.model-legend span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: var(--color-muted);
+}
+
+.model-legend i {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+}
+
+.model-legend-selected {
+    background-color: var(--color-accent);
+}
+
+.model-legend-ml {
+    background-color: #346044;
+}
+
+.model-legend-baseline {
+    background-color: #a7bca9;
+}
+
+/* ==============================
+   Confusion Matrix
+   ============================== */
+
+#confusion-matrix svg {
+    width: 100%;
+    height: auto;
+}
+
+#classification-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+
+    margin-top: 20px;
+    padding-top: 20px;
+
+    border-top: 1px solid var(--color-border);
+}
+
+.classification-metric {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 12px 8px;
+
+    background-color: var(--color-background);
+    border-radius: 6px;
+}
+
+.classification-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.classification-label {
+    font-size: 12px;
+    color: var(--color-muted);
+    margin-top: 4px;
+}
+
+/* ==============================
+   Model Explainability
+   ============================== */
+
+#feature-importance-chart svg {
+    width: 100%;
+    height: auto;
+}
+
+.importance-bar {
+    transition: opacity 0.15s ease;
+}
+
+.importance-bar:hover {
+    opacity: 0.75;
+}
+
+.importance-error,
+.importance-value {
+    pointer-events: none;
+}
+
+.chart-card .importance-note {
+    font-size: 11px;
+    line-height: 1.6;
+    color: var(--color-muted);
+    margin: 12px 0 20px;
+}
+
+.chart-insight {
+    padding: 16px;
+    margin-top: 20px;
+
+    background-color: var(--color-background);
+    border-left: 3px solid var(--color-accent);
+    border-radius: 0 6px 6px 0;
+}
+
+.chart-insight strong {
+    font-size: 13px;
+    color: var(--color-primary);
+}
+
+.chart-insight p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 8px 0 0;
+}
+
+/* ==============================
+   Historical County Risk Errors
+   ============================== */
+
+#risk-group-chart svg {
+    width: 100%;
+    height: auto;
+}
+
+.risk-bar {
+    transition: opacity 0.15s ease;
+}
+
+.risk-bar:hover {
+    opacity: 0.75;
+}
+
+.risk-legend-fn {
+    background-color: var(--color-accent);
+}
+
+.risk-legend-fp {
+    background-color: #346044;
+}
+
+/* ==============================
+   Monthly Prediction Errors
+   ============================== */
+
+#monthly-errors-chart svg {
+    width: 100%;
+    height: auto;
+}
+
+.monthly-error-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+#monthly-error-select {
+    padding: 8px 12px;
+
+    background-color: var(--color-background);
+    color: var(--color-text);
+
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+.monthly-error-bar {
+    transition: opacity 0.15s ease;
+}
+
+.monthly-error-bar:hover {
+    opacity: 0.75;
+}
+
+.monthly-error-value {
+    cursor: default;
+}
+
+#monthly-errors-chart {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* ==============================
+   Shared Chart Tooltips
+   ============================== */
+
+.chart-tooltip {
+    position: fixed;
+    z-index: 300;
+
+    max-width: min(280px, calc(100vw - 24px));
+
+    pointer-events: none;
+}
+
+.importance-value,
+.risk-value,
+.monthly-error-value {
+    pointer-events: auto;
+    cursor: help;
+    user-select: none;
+}
+
+.importance-bar,
+.risk-bar,
+.monthly-error-bar {
+    cursor: help;
+}
+
+/* ==============================
+   Chart Typography Refinements
+   ============================== */
+
+.importance-value,
+.risk-value {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.risk-county-count {
+    font-size: 12px;
+}
+
+.monthly-error-value {
+    font-size: 14px;
+}
+
+#map-legend svg text {
+    font-size: 12px;
+}
+
+.metric-value,
+.probability-value,
+.classification-value,
+.importance-value,
+.risk-value,
+.monthly-error-value {
+    font-variant-numeric: tabular-nums;
+}
+
+@media (hover: none) and (pointer: coarse) {
+    .chart-tooltip {
+        display: none;
+    }
+}
+
+/* Accessible County Selection */
+
+.county-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+#county-select {
+    padding: 8px 12px;
+    max-width: 100%;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+}
+
+@media (max-width: 640px) {
+    .county-controls {
+        align-items: stretch;
+        flex-direction: column;
+    }
+} 

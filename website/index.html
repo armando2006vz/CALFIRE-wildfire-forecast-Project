@@ -1,0 +1,636 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="A data science project exploring county-level wildfire forecasting in California using historical weather, geography, and machine learning.">
+
+    <title>California Wildfire Forecast</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+
+<script type="module" src="main.js?v=2"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header class="site-header">
+        <nav class="navbar">
+
+            <a class="brand" href="#overview">
+                California Wildfire Forecast
+            </a>
+
+            <div class="nav-links">
+                <a href="#forecasts">Forecasts</a>
+                <a href="#history">Historical Trends</a>
+                <a href="#performance">Performance</a>
+                <a href="#explainability">Explainability</a>
+                <a href="#methodology">Methodology</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Project Overview -->
+
+        <section id="overview" class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    Environmental Data Science
+                    &middot; Machine Learning
+                </p>
+
+                <h1>
+                    Can we predict where wildfires
+                    will occur next week?
+                </h1>
+
+                <p class="hero-description">
+    Using historical weather, location, and seasonal
+    patterns to estimate the probability of a wildfire
+    occurring in a California county the following week.
+</p>
+
+                <div class="hero-actions">
+
+                    <a href="#forecasts" class="primary-button">
+                        Explore Forecasts
+                    </a>
+
+                    <a href="#methodology" class="secondary-button">
+                        View Methodology
+                    </a>
+
+                </div>
+
+                <p class="research-notice">
+                    Retrospective research prototype.
+                    Not an operational wildfire warning system.
+                </p>
+
+            </div>
+
+
+            <!-- Key Project Metrics -->
+
+            <div class="hero-metrics">
+
+                <div class="metric-card">
+                    <span class="metric-value">46</span>
+                    <span class="metric-label">
+                        California Counties
+                    </span>
+                </div>
+
+                <div class="metric-card">
+                    <span class="metric-value">5,244</span>
+                    <span class="metric-label">
+                        Historical County-Weeks
+                    </span>
+                </div>
+
+                <div class="metric-card">
+                    <span class="metric-value">0.852</span>
+                    <span class="metric-label">
+                        Test ROC-AUC
+                    </span>
+                </div>
+
+                <div class="metric-card">
+                    <span class="metric-value">+56.3%</span>
+                    <span class="metric-label">
+                        Average Precision Improvement
+                        over County Baseline
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Interactive Forecasts -->
+
+        <section id="forecasts" class="dashboard-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">01 / Wildfire Forecasts</p>
+
+                <h2>Where was wildfire risk highest?</h2>
+
+<p>
+    Select a week and county to compare the model's
+    predicted wildfire probability with what actually
+    happened from July through December 2025.
+</p>
+
+            </div>
+
+            <div class="forecast-controls">
+
+                <label for="week-slider">
+                    Target Week
+                </label>
+
+                <input
+                    type="range"
+                    id="week-slider"
+                    min="0"
+                    max="23"
+                    value="0"
+                    step="1"
+                    disabled
+                >
+
+                <span id="selected-week">
+                    Loading forecast dates...
+                </span>
+
+            </div>
+
+            <div class="forecast-layout">
+
+                <div class="chart-card">
+
+                    <h3>California Wildfire Probability</h3>
+
+                    <div class="county-controls">
+    <label for="county-select">Select County</label>
+
+    <select id="county-select" disabled>
+        <option value="">Choose a county</option>
+    </select>
+</div>
+
+                    <div id="forecast-map"></div>
+
+                    <div id="map-legend"></div>
+
+                </div>
+
+                <aside class="chart-card county-panel">
+
+                    <h3 id="county-name">County Details</h3>
+
+                    <div id="county-details">
+
+                        <p>
+    Choose a county from the dropdown or click on
+    the map to see its predicted wildfire probability
+    and actual outcome for the selected week.
+</p>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <!-- Historical Trends -->
+
+        <section id="history" class="dashboard-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">02 / Historical Trends</p>
+
+                <h2>Understanding historical wildfire patterns</h2>
+
+                <p>
+                    Explore recorded wildfire activity
+                    and seasonal patterns from October 2023
+                    through December 2025.
+                </p>
+
+            </div>
+
+            <div class="chart-grid">
+
+                <div class="chart-card">
+
+                    <h3>Weekly Wildfire Occurrence</h3>
+
+                    <p class="chart-description">
+    Number of covered counties with at least one
+    recorded wildfire each week.
+</p>
+
+                    <div id="weekly-trends-chart"></div>
+
+                </div>
+
+                <div class="chart-card">
+
+                    <h3>Seasonal Wildfire Patterns</h3>
+
+                    <p class="chart-description">
+    How often counties experienced at least one
+    recorded wildfire in a given week, grouped by month.
+</p>
+
+                    <div id="seasonal-trends-chart"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Model Performance -->
+
+        <section id="performance" class="dashboard-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">03 / Model Performance</p>
+
+                <h2>How well can we predict wildfire occurrence?</h2>
+
+                <p>
+                    Compare machine learning models against
+                    historical baselines using chronological
+                    test data.
+                </p>
+
+            </div>
+
+            <div class="chart-grid">
+
+                <div class="chart-card">
+
+                    <h3>Model Comparison</h3>
+
+                    <label for="metric-select">
+                        Evaluation Metric
+                    </label>
+
+                    <select id="metric-select" disabled>
+
+                        <option value="Average Precision">
+                            Average Precision
+                        </option>
+
+                        <option value="ROC-AUC">
+                            ROC-AUC
+                        </option>
+
+                        <option value="Brier Score">
+                            Brier Score
+                        </option>
+
+                    </select>
+
+                    <p id="metric-description" class="chart-description">
+    Higher average precision indicates better
+    identification of positive wildfire outcomes.
+</p>
+
+<div id="model-comparison-chart"></div>
+
+<div class="model-legend">
+
+    <span>
+        <i class="model-legend-selected"></i>
+        Selected model
+    </span>
+
+    <span>
+        <i class="model-legend-ml"></i>
+        Other ML models
+    </span>
+
+    <span>
+        <i class="model-legend-baseline"></i>
+        Historical baselines
+    </span>
+
+</div>
+
+                </div>
+
+                <div class="chart-card">
+
+                    <h3>Selected Model Prediction Outcomes</h3>
+
+<p class="chart-description">
+    How often the final model was right or wrong.
+    A predicted probability of 26% or higher was
+    classified as a wildfire prediction.
+</p>
+
+<div id="confusion-matrix"></div>
+
+<div id="classification-metrics"></div>
+
+                <div class="chart-insight">
+    <strong>Key Finding</strong>
+
+    <p>
+        The model correctly identified 80 of 149
+        county-weeks with recorded wildfires.
+        Although it detected more than half of all
+        positive outcomes, it still missed 69,
+        highlighting an important limitation.
+    </p>
+</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Model Explainability -->
+
+        <section id="explainability" class="dashboard-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">04 / Explainability</p>
+
+                <h2>What drives wildfire predictions?</h2>
+
+                <p>
+                    Investigate the features that influence
+                    predictions and identify where the model
+                    performs well or struggles.
+                </p>
+
+            </div>
+
+            <div class="chart-grid">
+
+                <div class="chart-card">
+
+                    <h3>Grouped Feature Importance</h3>
+
+<p class="chart-description">
+    How much model performance decreases when each
+    group of features is randomly shuffled. A larger
+    decrease means the model relies more on that group.
+</p>
+
+<div id="feature-importance-chart"></div>
+
+<p class="importance-note">
+    Error bars represent one standard deviation across
+    50 permutation repetitions. Feature groups overlap,
+    so importance values are not additive.
+</p>
+
+<div class="chart-insight">
+    <strong>Key Finding</strong>
+
+    <p>
+    Location and time of year had the greatest impact
+    on model performance. Weather provided additional
+    predictive information, while shuffling both wind
+    variables together had little effect.
+</p>
+</div>
+
+                </div>
+
+                <div class="chart-card">
+
+                    <h3>Errors by Historical County Risk</h3>
+
+<p class="chart-description">
+    Compare missed wildfires and false alarms across
+    counties grouped by how frequently wildfires were
+    recorded during the training period.
+</p>
+
+<div id="risk-group-chart"></div>
+
+<div class="model-legend">
+
+    <span>
+        <i class="risk-legend-fn"></i>
+        False negative rate
+    </span>
+
+    <span>
+        <i class="risk-legend-fp"></i>
+        False positive rate
+    </span>
+
+</div>
+
+<p class="importance-note">
+    Risk groups are based on historical training data,
+    not official wildfire hazard classifications.
+    The low-risk group contains only 14 positive
+    county-week observations.
+</p>
+
+<div class="chart-insight">
+
+    <strong>Key Finding</strong>
+
+    <p>
+    The model missed all 14 weeks with recorded
+    wildfires in historically low-risk counties.
+    It detected a greater share of wildfire occurrences
+    in high-risk counties but also produced more
+    false alarms relative to weeks without wildfires.
+</p>
+
+</div>
+
+                </div>
+
+                <div class="chart-card full-width">
+
+                    <h3>Prediction Errors Over Time</h3>
+
+<p class="chart-description">
+    Explore how classification errors changed throughout
+    the July–December 2025 chronological test period.
+    Compare monthly error counts and error rates.
+</p>
+
+<div class="monthly-error-controls">
+
+    <label for="monthly-error-select">
+        Display Metric
+    </label>
+
+    <select id="monthly-error-select">
+        <option value="counts">Error Counts</option>
+        <option value="rates">Error Rates</option>
+    </select>
+
+</div>
+
+<p id="monthly-error-description" class="chart-description">
+    Number of false negative and false positive
+    county-week predictions each month.
+</p>
+
+<div id="monthly-errors-chart"></div>
+
+<div class="model-legend">
+
+    <span>
+        <i class="risk-legend-fn"></i>
+        <span id="monthly-fn-label">False negatives</span>
+    </span>
+
+    <span>
+        <i class="risk-legend-fp"></i>
+        <span id="monthly-fp-label">False positives</span>
+    </span>
+
+</div>
+
+<p class="importance-note">
+    Monthly observation counts vary. December contains
+    only three evaluated weeks and two positive
+    county-week observations.
+</p>
+
+<div class="chart-insight">
+
+    <strong>Key Finding</strong>
+
+    <p>
+        July and August accounted for 80.2% of all
+        false positives. The model missed a greater
+        proportion of recorded wildfire occurrences
+        later in the test period, including 12 of 14
+        positive county-weeks in October.
+    </p>
+
+</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Methodology -->
+
+        <section id="methodology" class="dashboard-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">05 / Methodology</p>
+
+                <h2>From historical data to wildfire forecasts</h2>
+
+                <p>
+                    A reproducible data science workflow
+                    integrating geographic, environmental,
+                    and historical wildfire information.
+                </p>
+
+            </div>
+
+            <div class="methodology-grid">
+
+                <article class="chart-card">
+
+                    <h3>Data Sources</h3>
+
+                    <p>
+                        Historical CAL FIRE wildfire perimeter
+                        records, CIMIS weather observations,
+                        and California county boundaries.
+                    </p>
+
+                </article>
+
+                <article class="chart-card">
+
+                    <h3>Predictive Modeling</h3>
+
+                    <p>
+                        Logistic regression, Random Forest,
+                        and XGBoost were evaluated using
+                        expanding chronological validation
+                        and historical baselines.
+                    </p>
+
+                </article>
+
+                <article class="chart-card">
+
+                    <h3>Model Selection</h3>
+
+                    <p>
+    Logistic regression was selected based on
+    its highest average precision across
+    chronological validation folds.
+    Its interpretability provides an additional
+    advantage.
+</p>
+
+                </article>
+
+                <article class="chart-card">
+
+                    <h3>Limitations</h3>
+
+                    <p>
+    The dataset covers just over two years and 46
+    of California's 58 counties. Incomplete wildfire
+    records and difficulty detecting unexpected wildfire
+    activity limit the model's real-world use.
+</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+
+        <p>California Wildfire Forecast</p>
+
+        <p>
+            A retrospective environmental data science
+            and machine learning research project.
+        </p>
+
+        <p>
+            Not intended for emergency response,
+            evacuation decisions, or live wildfire warnings.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
+ 

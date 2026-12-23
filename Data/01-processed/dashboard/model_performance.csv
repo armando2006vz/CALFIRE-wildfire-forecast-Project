@@ -1,0 +1,7 @@
+Model,Model Type,Average Precision,ROC-AUC,Brier Score,Selected Model
+Historical Prevalence,Baseline,0.134964,0.5,0.117021,False
+Persistence,Baseline,0.244614,0.662409,0.167572,False
+Historical County Risk,Baseline,0.33420859696939365,0.762694,0.103182,False
+Logistic Regression,Machine Learning,0.5223659284812118,0.8522224955198707,0.08827106045021829,True
+Random Forest,Machine Learning,0.4918199983462139,0.8405003689518253,0.18886445031723173,False
+XGBoost,Machine Learning,0.5069477841189439,0.847320706981974,0.11283324658870697,False

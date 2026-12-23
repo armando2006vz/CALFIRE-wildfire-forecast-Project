@@ -1,0 +1,4 @@
+Risk Group,Historical Risk,Actual Positives,Actual Negatives,True Positive,True Negative,False Negative,False Positive,Counties,False Negative Rate,False Positive Rate
+Low,0.014423076923076924,14,370,0,370,14,0,16,1.0,0.0
+Medium,0.09294871794871795,43,341,15,310,28,31,16,0.6511627906976745,0.09090909090909091
+High,0.2664835164835165,92,244,65,169,27,75,14,0.29347826086956524,0.3073770491803279

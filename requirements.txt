@@ -1,0 +1,26 @@
+# Data processing
+pandas==3.0.3
+numpy==2.5.0
+
+# Geospatial analysis
+geopandas==1.1.4
+shapely==2.1.2
+pyproj==3.7.2
+
+# Data visualization
+matplotlib==3.11.0
+plotly==6.9.0
+
+# Statistical analysis
+scipy==1.18.0
+statsmodels==0.14.6
+
+# Machine learning
+scikit-learn==1.9.0
+xgboost==3.2.0
+
+# Model serialization
+joblib==1.5.3
+
+# Jupyter Notebook support
+ipykernel==7.3.0

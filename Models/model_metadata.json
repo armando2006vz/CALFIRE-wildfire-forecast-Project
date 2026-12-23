@@ -1,0 +1,28 @@
+{
+    "model": "Logistic Regression",
+    "feature_set": "Current Weather",
+    "features": [
+        "County",
+        "month_sin",
+        "month_cos",
+        "avg_temp",
+        "avg_humidity",
+        "avg_wind_speed",
+        "avg_max_wind_speed",
+        "total_precip"
+    ],
+    "threshold": 0.26,
+    "forecast_horizon_weeks": 1,
+    "counties": 46,
+    "training_observations": 3588,
+    "testing_observations": 1104,
+    "training_target_start": "2024-01-08",
+    "training_target_end": "2025-06-30",
+    "testing_target_start": "2025-07-07",
+    "testing_target_end": "2025-12-15",
+    "cv_average_precision": 0.49901941765770097,
+    "test_average_precision": 0.5223659284812118,
+    "test_roc_auc": 0.8522224955198707,
+    "test_brier_score": 0.08827106045021829,
+    "sklearn_version": "1.9.0"
+}

@@ -1,0 +1,28 @@
+# Python and Conda environments
+calfire/
+.venv/
+venv/
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+
+# Raw datasets
+Data/00-rawdata/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Archived experiments
+archive/

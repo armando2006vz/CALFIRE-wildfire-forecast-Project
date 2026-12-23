@@ -1,0 +1,1105 @@
+County,observation_week,target_week,actual,predicted,probability,model,threshold,Outcome
+Alameda,2025-06-30,2025-07-07,0,0,0.1564495152959873,Logistic Regression,0.26,True Negative
+Alpine,2025-06-30,2025-07-07,0,0,0.0087596044583896,Logistic Regression,0.26,True Negative
+Amador,2025-06-30,2025-07-07,0,0,0.1368495621966609,Logistic Regression,0.26,True Negative
+Butte,2025-06-30,2025-07-07,1,1,0.550024970310664,Logistic Regression,0.26,True Positive
+Colusa,2025-06-30,2025-07-07,0,0,0.0696991151978697,Logistic Regression,0.26,True Negative
+Contra Costa,2025-06-30,2025-07-07,0,0,0.2179395494829413,Logistic Regression,0.26,True Negative
+Del Norte,2025-06-30,2025-07-07,1,0,0.0924866591234192,Logistic Regression,0.26,False Negative
+El Dorado,2025-06-30,2025-07-07,0,1,0.4053511353663951,Logistic Regression,0.26,False Positive
+Fresno,2025-06-30,2025-07-07,1,1,0.6731828224611144,Logistic Regression,0.26,True Positive
+Humboldt,2025-06-30,2025-07-07,1,0,0.1235303486566274,Logistic Regression,0.26,False Negative
+Imperial,2025-06-30,2025-07-07,0,0,0.1582247589156298,Logistic Regression,0.26,True Negative
+Inyo,2025-06-30,2025-07-07,0,0,0.2182224131166711,Logistic Regression,0.26,True Negative
+Kern,2025-06-30,2025-07-07,1,1,0.947940442149905,Logistic Regression,0.26,True Positive
+Kings,2025-06-30,2025-07-07,0,0,0.2024782203923661,Logistic Regression,0.26,True Negative
+Lassen,2025-06-30,2025-07-07,1,1,0.320148972495307,Logistic Regression,0.26,True Positive
+Los Angeles,2025-06-30,2025-07-07,0,1,0.2915816527764008,Logistic Regression,0.26,False Positive
+Marin,2025-06-30,2025-07-07,0,0,0.0094067593170429,Logistic Regression,0.26,True Negative
+Mendocino,2025-06-30,2025-07-07,0,1,0.4727848823654323,Logistic Regression,0.26,False Positive
+Modoc,2025-06-30,2025-07-07,0,0,0.2453570720280444,Logistic Regression,0.26,True Negative
+Monterey,2025-06-30,2025-07-07,1,1,0.3818244340445885,Logistic Regression,0.26,True Positive
+Napa,2025-06-30,2025-07-07,0,0,0.0315943882444253,Logistic Regression,0.26,True Negative
+Orange,2025-06-30,2025-07-07,0,0,0.0407338575221532,Logistic Regression,0.26,True Negative
+Placer,2025-06-30,2025-07-07,1,1,0.3285054831975668,Logistic Regression,0.26,True Positive
+Plumas,2025-06-30,2025-07-07,0,0,0.0932105961118069,Logistic Regression,0.26,True Negative
+Riverside,2025-06-30,2025-07-07,1,1,0.7241291726334282,Logistic Regression,0.26,True Positive
+Sacramento,2025-06-30,2025-07-07,0,0,0.17026357288917,Logistic Regression,0.26,True Negative
+San Benito,2025-06-30,2025-07-07,0,1,0.3216328975998308,Logistic Regression,0.26,False Positive
+San Bernardino,2025-06-30,2025-07-07,1,1,0.5518905478445207,Logistic Regression,0.26,True Positive
+San Diego,2025-06-30,2025-07-07,1,1,0.7169381926763404,Logistic Regression,0.26,True Positive
+San Joaquin,2025-06-30,2025-07-07,0,0,0.1738434792685077,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-06-30,2025-07-07,0,1,0.718360006698225,Logistic Regression,0.26,False Positive
+San Mateo,2025-06-30,2025-07-07,0,0,0.0093897397349393,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-06-30,2025-07-07,0,1,0.4356452132248243,Logistic Regression,0.26,False Positive
+Santa Clara,2025-06-30,2025-07-07,0,0,0.1189798337673739,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-06-30,2025-07-07,0,0,0.0102699409300394,Logistic Regression,0.26,True Negative
+Shasta,2025-06-30,2025-07-07,0,1,0.2706281452984155,Logistic Regression,0.26,False Positive
+Siskiyou,2025-06-30,2025-07-07,0,1,0.4939409396423393,Logistic Regression,0.26,False Positive
+Solano,2025-06-30,2025-07-07,0,0,0.0117981431301453,Logistic Regression,0.26,True Negative
+Sonoma,2025-06-30,2025-07-07,0,0,0.0350891659397403,Logistic Regression,0.26,True Negative
+Stanislaus,2025-06-30,2025-07-07,0,0,0.2071506476218348,Logistic Regression,0.26,True Negative
+Sutter,2025-06-30,2025-07-07,0,0,0.0147615876884971,Logistic Regression,0.26,True Negative
+Tehama,2025-06-30,2025-07-07,1,1,0.4189326737442656,Logistic Regression,0.26,True Positive
+Tulare,2025-06-30,2025-07-07,0,1,0.3604526521936899,Logistic Regression,0.26,False Positive
+Ventura,2025-06-30,2025-07-07,0,1,0.4061559276443561,Logistic Regression,0.26,False Positive
+Yolo,2025-06-30,2025-07-07,0,0,0.0124361436990564,Logistic Regression,0.26,True Negative
+Yuba,2025-06-30,2025-07-07,0,1,0.3837354206981463,Logistic Regression,0.26,False Positive
+Alameda,2025-07-07,2025-07-14,0,0,0.1808753480754744,Logistic Regression,0.26,True Negative
+Alpine,2025-07-07,2025-07-14,0,0,0.0171605476031282,Logistic Regression,0.26,True Negative
+Amador,2025-07-07,2025-07-14,0,0,0.1614084582087335,Logistic Regression,0.26,True Negative
+Butte,2025-07-07,2025-07-14,1,1,0.6127837721472817,Logistic Regression,0.26,True Positive
+Colusa,2025-07-07,2025-07-14,0,0,0.0757079125699282,Logistic Regression,0.26,True Negative
+Contra Costa,2025-07-07,2025-07-14,0,0,0.2212075121178645,Logistic Regression,0.26,True Negative
+Del Norte,2025-07-07,2025-07-14,0,0,0.0989770152587437,Logistic Regression,0.26,True Negative
+El Dorado,2025-07-07,2025-07-14,1,1,0.4121094781463263,Logistic Regression,0.26,True Positive
+Fresno,2025-07-07,2025-07-14,0,1,0.7163371780810965,Logistic Regression,0.26,False Positive
+Humboldt,2025-07-07,2025-07-14,0,0,0.1057776961266643,Logistic Regression,0.26,True Negative
+Imperial,2025-07-07,2025-07-14,0,0,0.1466277077292195,Logistic Regression,0.26,True Negative
+Inyo,2025-07-07,2025-07-14,0,1,0.3215779038694708,Logistic Regression,0.26,False Positive
+Kern,2025-07-07,2025-07-14,1,1,0.94759681747824,Logistic Regression,0.26,True Positive
+Kings,2025-07-07,2025-07-14,0,0,0.2275995126267439,Logistic Regression,0.26,True Negative
+Lassen,2025-07-07,2025-07-14,1,1,0.3775097472385428,Logistic Regression,0.26,True Positive
+Los Angeles,2025-07-07,2025-07-14,0,1,0.3261576119011833,Logistic Regression,0.26,False Positive
+Marin,2025-07-07,2025-07-14,0,0,0.0103984316960854,Logistic Regression,0.26,True Negative
+Mendocino,2025-07-07,2025-07-14,0,1,0.5082947043960069,Logistic Regression,0.26,False Positive
+Modoc,2025-07-07,2025-07-14,1,1,0.3629525073640933,Logistic Regression,0.26,True Positive
+Monterey,2025-07-07,2025-07-14,0,1,0.397846059367381,Logistic Regression,0.26,False Positive
+Napa,2025-07-07,2025-07-14,0,0,0.0376008005497029,Logistic Regression,0.26,True Negative
+Orange,2025-07-07,2025-07-14,0,0,0.0442373142232654,Logistic Regression,0.26,True Negative
+Placer,2025-07-07,2025-07-14,0,1,0.3205499357423201,Logistic Regression,0.26,False Positive
+Plumas,2025-07-07,2025-07-14,0,0,0.091326909288477,Logistic Regression,0.26,True Negative
+Riverside,2025-07-07,2025-07-14,1,1,0.751284045908047,Logistic Regression,0.26,True Positive
+Sacramento,2025-07-07,2025-07-14,0,0,0.1727583664198016,Logistic Regression,0.26,True Negative
+San Benito,2025-07-07,2025-07-14,0,1,0.3093048353070899,Logistic Regression,0.26,False Positive
+San Bernardino,2025-07-07,2025-07-14,1,1,0.629688127794395,Logistic Regression,0.26,True Positive
+San Diego,2025-07-07,2025-07-14,0,1,0.7118796699252787,Logistic Regression,0.26,False Positive
+San Joaquin,2025-07-07,2025-07-14,0,0,0.1922852245594339,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-07-07,2025-07-14,1,1,0.7148475328519913,Logistic Regression,0.26,True Positive
+San Mateo,2025-07-07,2025-07-14,0,0,0.009676754922202,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-07-07,2025-07-14,0,1,0.4599438654610653,Logistic Regression,0.26,False Positive
+Santa Clara,2025-07-07,2025-07-14,0,0,0.1381245456262684,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-07-07,2025-07-14,0,0,0.0097723369451606,Logistic Regression,0.26,True Negative
+Shasta,2025-07-07,2025-07-14,0,1,0.4441611216906443,Logistic Regression,0.26,False Positive
+Siskiyou,2025-07-07,2025-07-14,0,1,0.7026041194246385,Logistic Regression,0.26,False Positive
+Solano,2025-07-07,2025-07-14,0,0,0.0117928032618398,Logistic Regression,0.26,True Negative
+Sonoma,2025-07-07,2025-07-14,0,0,0.0343840242168008,Logistic Regression,0.26,True Negative
+Stanislaus,2025-07-07,2025-07-14,0,0,0.224323449977837,Logistic Regression,0.26,True Negative
+Sutter,2025-07-07,2025-07-14,0,0,0.0141354729298859,Logistic Regression,0.26,True Negative
+Tehama,2025-07-07,2025-07-14,1,1,0.4265263697647526,Logistic Regression,0.26,True Positive
+Tulare,2025-07-07,2025-07-14,0,1,0.3619532622411449,Logistic Regression,0.26,False Positive
+Ventura,2025-07-07,2025-07-14,0,1,0.4124798692743538,Logistic Regression,0.26,False Positive
+Yolo,2025-07-07,2025-07-14,0,0,0.0126723871417442,Logistic Regression,0.26,True Negative
+Yuba,2025-07-07,2025-07-14,0,1,0.4132421838303057,Logistic Regression,0.26,False Positive
+Alameda,2025-07-14,2025-07-21,1,0,0.1534299685013535,Logistic Regression,0.26,False Negative
+Alpine,2025-07-14,2025-07-21,0,0,0.0134991857438338,Logistic Regression,0.26,True Negative
+Amador,2025-07-14,2025-07-21,0,0,0.127328240085404,Logistic Regression,0.26,True Negative
+Butte,2025-07-14,2025-07-21,0,1,0.5337305675163564,Logistic Regression,0.26,False Positive
+Colusa,2025-07-14,2025-07-21,0,0,0.0575420570448695,Logistic Regression,0.26,True Negative
+Contra Costa,2025-07-14,2025-07-21,0,0,0.1780189678470648,Logistic Regression,0.26,True Negative
+Del Norte,2025-07-14,2025-07-21,0,0,0.142509563552056,Logistic Regression,0.26,True Negative
+El Dorado,2025-07-14,2025-07-21,1,1,0.4075032078490657,Logistic Regression,0.26,True Positive
+Fresno,2025-07-14,2025-07-21,0,1,0.7057135116170448,Logistic Regression,0.26,False Positive
+Humboldt,2025-07-14,2025-07-21,0,0,0.1327507040426785,Logistic Regression,0.26,True Negative
+Imperial,2025-07-14,2025-07-21,0,0,0.1586076730434018,Logistic Regression,0.26,True Negative
+Inyo,2025-07-14,2025-07-21,1,1,0.2983423850680892,Logistic Regression,0.26,True Positive
+Kern,2025-07-14,2025-07-21,1,1,0.9474531383448916,Logistic Regression,0.26,True Positive
+Kings,2025-07-14,2025-07-21,0,0,0.248827558193357,Logistic Regression,0.26,True Negative
+Lassen,2025-07-14,2025-07-21,1,1,0.363279372735022,Logistic Regression,0.26,True Positive
+Los Angeles,2025-07-14,2025-07-21,0,1,0.2692820334655417,Logistic Regression,0.26,False Positive
+Marin,2025-07-14,2025-07-21,0,0,0.0080712954689679,Logistic Regression,0.26,True Negative
+Mendocino,2025-07-14,2025-07-21,1,1,0.4563134561489719,Logistic Regression,0.26,True Positive
+Modoc,2025-07-14,2025-07-21,1,1,0.2931194737180261,Logistic Regression,0.26,True Positive
+Monterey,2025-07-14,2025-07-21,0,1,0.3670587509486301,Logistic Regression,0.26,False Positive
+Napa,2025-07-14,2025-07-21,0,0,0.0346520041753904,Logistic Regression,0.26,True Negative
+Orange,2025-07-14,2025-07-21,0,0,0.0407370146911676,Logistic Regression,0.26,True Negative
+Placer,2025-07-14,2025-07-21,0,0,0.247812203364889,Logistic Regression,0.26,True Negative
+Plumas,2025-07-14,2025-07-21,0,0,0.1016210411350499,Logistic Regression,0.26,True Negative
+Riverside,2025-07-14,2025-07-21,1,1,0.6847203881552586,Logistic Regression,0.26,True Positive
+Sacramento,2025-07-14,2025-07-21,0,0,0.1481756234451319,Logistic Regression,0.26,True Negative
+San Benito,2025-07-14,2025-07-21,1,1,0.2692442369074315,Logistic Regression,0.26,True Positive
+San Bernardino,2025-07-14,2025-07-21,0,1,0.5763082545498969,Logistic Regression,0.26,False Positive
+San Diego,2025-07-14,2025-07-21,1,1,0.5366215914033231,Logistic Regression,0.26,True Positive
+San Joaquin,2025-07-14,2025-07-21,0,0,0.1550825532477409,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-07-14,2025-07-21,1,1,0.7059534955343839,Logistic Regression,0.26,True Positive
+San Mateo,2025-07-14,2025-07-21,0,0,0.0093893668809214,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-07-14,2025-07-21,0,1,0.4461305236290735,Logistic Regression,0.26,False Positive
+Santa Clara,2025-07-14,2025-07-21,0,0,0.1148778432512456,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-07-14,2025-07-21,0,0,0.0088435668378599,Logistic Regression,0.26,True Negative
+Shasta,2025-07-14,2025-07-21,0,1,0.3723997378700266,Logistic Regression,0.26,False Positive
+Siskiyou,2025-07-14,2025-07-21,0,1,0.6614167007777214,Logistic Regression,0.26,False Positive
+Solano,2025-07-14,2025-07-21,0,0,0.0094362679277269,Logistic Regression,0.26,True Negative
+Sonoma,2025-07-14,2025-07-21,0,0,0.0319468421046321,Logistic Regression,0.26,True Negative
+Stanislaus,2025-07-14,2025-07-21,0,0,0.1936402984829801,Logistic Regression,0.26,True Negative
+Sutter,2025-07-14,2025-07-21,0,0,0.0121565450206913,Logistic Regression,0.26,True Negative
+Tehama,2025-07-14,2025-07-21,0,1,0.3850466836023583,Logistic Regression,0.26,False Positive
+Tulare,2025-07-14,2025-07-21,0,1,0.3471292935738291,Logistic Regression,0.26,False Positive
+Ventura,2025-07-14,2025-07-21,0,1,0.4161497492428854,Logistic Regression,0.26,False Positive
+Yolo,2025-07-14,2025-07-21,0,0,0.0101825265005076,Logistic Regression,0.26,True Negative
+Yuba,2025-07-14,2025-07-21,0,1,0.3658576753494199,Logistic Regression,0.26,False Positive
+Alameda,2025-07-21,2025-07-28,0,0,0.1524498743710118,Logistic Regression,0.26,True Negative
+Alpine,2025-07-21,2025-07-28,0,0,0.0070413956070253,Logistic Regression,0.26,True Negative
+Amador,2025-07-21,2025-07-28,0,0,0.0760880652796097,Logistic Regression,0.26,True Negative
+Butte,2025-07-21,2025-07-28,0,1,0.4709195415181459,Logistic Regression,0.26,False Positive
+Colusa,2025-07-21,2025-07-28,0,0,0.0499979057167455,Logistic Regression,0.26,True Negative
+Contra Costa,2025-07-21,2025-07-28,0,0,0.1591252121983945,Logistic Regression,0.26,True Negative
+Del Norte,2025-07-21,2025-07-28,0,0,0.0823179986407954,Logistic Regression,0.26,True Negative
+El Dorado,2025-07-21,2025-07-28,0,1,0.2955095403048135,Logistic Regression,0.26,False Positive
+Fresno,2025-07-21,2025-07-28,0,1,0.6116718217294205,Logistic Regression,0.26,False Positive
+Humboldt,2025-07-21,2025-07-28,0,0,0.1457444594164205,Logistic Regression,0.26,True Negative
+Imperial,2025-07-21,2025-07-28,0,0,0.1682468215699088,Logistic Regression,0.26,True Negative
+Inyo,2025-07-21,2025-07-28,0,1,0.2910222899315013,Logistic Regression,0.26,False Positive
+Kern,2025-07-21,2025-07-28,1,1,0.9326437925877012,Logistic Regression,0.26,True Positive
+Kings,2025-07-21,2025-07-28,0,0,0.1871414120385061,Logistic Regression,0.26,True Negative
+Lassen,2025-07-21,2025-07-28,1,0,0.247990561143299,Logistic Regression,0.26,False Negative
+Los Angeles,2025-07-21,2025-07-28,0,0,0.2392807984166916,Logistic Regression,0.26,True Negative
+Marin,2025-07-21,2025-07-28,0,0,0.0092041104451164,Logistic Regression,0.26,True Negative
+Mendocino,2025-07-21,2025-07-28,0,1,0.4173626131985052,Logistic Regression,0.26,False Positive
+Modoc,2025-07-21,2025-07-28,1,0,0.1915074530286495,Logistic Regression,0.26,False Negative
+Monterey,2025-07-21,2025-07-28,0,1,0.3201921525284544,Logistic Regression,0.26,False Positive
+Napa,2025-07-21,2025-07-28,1,0,0.0313826890690369,Logistic Regression,0.26,False Negative
+Orange,2025-07-21,2025-07-28,0,0,0.0414859713898481,Logistic Regression,0.26,True Negative
+Placer,2025-07-21,2025-07-28,0,0,0.1638864242997589,Logistic Regression,0.26,True Negative
+Plumas,2025-07-21,2025-07-28,0,0,0.0374565000608388,Logistic Regression,0.26,True Negative
+Riverside,2025-07-21,2025-07-28,1,1,0.6752422449487966,Logistic Regression,0.26,True Positive
+Sacramento,2025-07-21,2025-07-28,0,0,0.1079611787539288,Logistic Regression,0.26,True Negative
+San Benito,2025-07-21,2025-07-28,0,1,0.2638766338822785,Logistic Regression,0.26,False Positive
+San Bernardino,2025-07-21,2025-07-28,1,1,0.5421282983693207,Logistic Regression,0.26,True Positive
+San Diego,2025-07-21,2025-07-28,0,1,0.5387515409431575,Logistic Regression,0.26,False Positive
+San Joaquin,2025-07-21,2025-07-28,0,0,0.1368080301777541,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-07-21,2025-07-28,1,1,0.6915600997306486,Logistic Regression,0.26,True Positive
+San Mateo,2025-07-21,2025-07-28,0,0,0.0092326875688553,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-07-21,2025-07-28,1,1,0.4124072410020853,Logistic Regression,0.26,True Positive
+Santa Clara,2025-07-21,2025-07-28,0,0,0.1289777913621869,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-07-21,2025-07-28,0,0,0.0099324596194839,Logistic Regression,0.26,True Negative
+Shasta,2025-07-21,2025-07-28,0,0,0.1886523978309387,Logistic Regression,0.26,True Negative
+Siskiyou,2025-07-21,2025-07-28,1,1,0.5105634935472363,Logistic Regression,0.26,True Positive
+Solano,2025-07-21,2025-07-28,0,0,0.0084152268361656,Logistic Regression,0.26,True Negative
+Sonoma,2025-07-21,2025-07-28,0,0,0.0290895831242963,Logistic Regression,0.26,True Negative
+Stanislaus,2025-07-21,2025-07-28,0,0,0.1670825320394069,Logistic Regression,0.26,True Negative
+Sutter,2025-07-21,2025-07-28,0,0,0.0116918377057996,Logistic Regression,0.26,True Negative
+Tehama,2025-07-21,2025-07-28,1,1,0.3668806830286213,Logistic Regression,0.26,True Positive
+Tulare,2025-07-21,2025-07-28,0,1,0.2935507509627309,Logistic Regression,0.26,False Positive
+Ventura,2025-07-21,2025-07-28,1,1,0.40092199275609,Logistic Regression,0.26,True Positive
+Yolo,2025-07-21,2025-07-28,0,0,0.0081430687476015,Logistic Regression,0.26,True Negative
+Yuba,2025-07-21,2025-07-28,0,1,0.2734890165060464,Logistic Regression,0.26,False Positive
+Alameda,2025-07-28,2025-08-04,0,0,0.1090600355731996,Logistic Regression,0.26,True Negative
+Alpine,2025-07-28,2025-08-04,0,0,0.0074182115208454,Logistic Regression,0.26,True Negative
+Amador,2025-07-28,2025-08-04,1,0,0.0939171412471225,Logistic Regression,0.26,False Negative
+Butte,2025-07-28,2025-08-04,0,1,0.4486302967556834,Logistic Regression,0.26,False Positive
+Colusa,2025-07-28,2025-08-04,0,0,0.04453768628412,Logistic Regression,0.26,True Negative
+Contra Costa,2025-07-28,2025-08-04,0,0,0.1535422109040165,Logistic Regression,0.26,True Negative
+Del Norte,2025-07-28,2025-08-04,0,0,0.0530734261314215,Logistic Regression,0.26,True Negative
+El Dorado,2025-07-28,2025-08-04,0,1,0.312874645667686,Logistic Regression,0.26,False Positive
+Fresno,2025-07-28,2025-08-04,1,1,0.6491479375166965,Logistic Regression,0.26,True Positive
+Humboldt,2025-07-28,2025-08-04,0,0,0.0991603556349528,Logistic Regression,0.26,True Negative
+Imperial,2025-07-28,2025-08-04,0,0,0.1791880927099068,Logistic Regression,0.26,True Negative
+Inyo,2025-07-28,2025-08-04,0,0,0.2263240765815553,Logistic Regression,0.26,True Negative
+Kern,2025-07-28,2025-08-04,1,1,0.9152106024660728,Logistic Regression,0.26,True Positive
+Kings,2025-07-28,2025-08-04,0,0,0.1733784990143566,Logistic Regression,0.26,True Negative
+Lassen,2025-07-28,2025-08-04,1,0,0.2461742228381513,Logistic Regression,0.26,False Negative
+Los Angeles,2025-07-28,2025-08-04,1,0,0.1953752159941316,Logistic Regression,0.26,False Negative
+Marin,2025-07-28,2025-08-04,0,0,0.0061566377522867,Logistic Regression,0.26,True Negative
+Mendocino,2025-07-28,2025-08-04,1,1,0.3511010173800585,Logistic Regression,0.26,True Positive
+Modoc,2025-07-28,2025-08-04,1,0,0.145084909611463,Logistic Regression,0.26,False Negative
+Monterey,2025-07-28,2025-08-04,0,1,0.2632357782139571,Logistic Regression,0.26,False Positive
+Napa,2025-07-28,2025-08-04,1,0,0.0226870525008573,Logistic Regression,0.26,False Negative
+Orange,2025-07-28,2025-08-04,0,0,0.028619670932781,Logistic Regression,0.26,True Negative
+Placer,2025-07-28,2025-08-04,1,0,0.1932631219763064,Logistic Regression,0.26,False Negative
+Plumas,2025-07-28,2025-08-04,0,0,0.0729542157853718,Logistic Regression,0.26,True Negative
+Riverside,2025-07-28,2025-08-04,1,1,0.6400023591095926,Logistic Regression,0.26,True Positive
+Sacramento,2025-07-28,2025-08-04,1,0,0.1153530545855794,Logistic Regression,0.26,False Negative
+San Benito,2025-07-28,2025-08-04,1,0,0.2224722300793227,Logistic Regression,0.26,False Negative
+San Bernardino,2025-07-28,2025-08-04,1,1,0.5175778466972526,Logistic Regression,0.26,True Positive
+San Diego,2025-07-28,2025-08-04,1,1,0.5613857183599671,Logistic Regression,0.26,True Positive
+San Joaquin,2025-07-28,2025-08-04,0,0,0.1179558946657908,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-07-28,2025-08-04,1,1,0.6179166052619658,Logistic Regression,0.26,True Positive
+San Mateo,2025-07-28,2025-08-04,0,0,0.0069220216896966,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-07-28,2025-08-04,0,1,0.3384716813517658,Logistic Regression,0.26,False Positive
+Santa Clara,2025-07-28,2025-08-04,0,0,0.0736038693402662,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-07-28,2025-08-04,0,0,0.0087167454183332,Logistic Regression,0.26,True Negative
+Shasta,2025-07-28,2025-08-04,1,0,0.2444150124701411,Logistic Regression,0.26,False Negative
+Siskiyou,2025-07-28,2025-08-04,0,1,0.4012560418855999,Logistic Regression,0.26,False Positive
+Solano,2025-07-28,2025-08-04,1,0,0.0072613304315113,Logistic Regression,0.26,False Negative
+Sonoma,2025-07-28,2025-08-04,0,0,0.0262924971356677,Logistic Regression,0.26,True Negative
+Stanislaus,2025-07-28,2025-08-04,0,0,0.154431858146797,Logistic Regression,0.26,True Negative
+Sutter,2025-07-28,2025-08-04,0,0,0.0091745395021885,Logistic Regression,0.26,True Negative
+Tehama,2025-07-28,2025-08-04,0,1,0.3161895697989232,Logistic Regression,0.26,False Positive
+Tulare,2025-07-28,2025-08-04,0,1,0.2711012258859354,Logistic Regression,0.26,False Positive
+Ventura,2025-07-28,2025-08-04,1,1,0.3179816317382466,Logistic Regression,0.26,True Positive
+Yolo,2025-07-28,2025-08-04,0,0,0.0083468983911279,Logistic Regression,0.26,True Negative
+Yuba,2025-07-28,2025-08-04,1,1,0.2935894616845618,Logistic Regression,0.26,True Positive
+Alameda,2025-08-04,2025-08-11,0,0,0.1498054549987418,Logistic Regression,0.26,True Negative
+Alpine,2025-08-04,2025-08-11,0,0,0.0126092223444716,Logistic Regression,0.26,True Negative
+Amador,2025-08-04,2025-08-11,0,0,0.1199378033292072,Logistic Regression,0.26,True Negative
+Butte,2025-08-04,2025-08-11,0,1,0.4854190938706108,Logistic Regression,0.26,False Positive
+Colusa,2025-08-04,2025-08-11,0,0,0.0623268121486458,Logistic Regression,0.26,True Negative
+Contra Costa,2025-08-04,2025-08-11,0,0,0.2220378796761936,Logistic Regression,0.26,True Negative
+Del Norte,2025-08-04,2025-08-11,0,0,0.0424434049418696,Logistic Regression,0.26,True Negative
+El Dorado,2025-08-04,2025-08-11,0,1,0.3335907896465812,Logistic Regression,0.26,False Positive
+Fresno,2025-08-04,2025-08-11,0,1,0.6475302738970158,Logistic Regression,0.26,False Positive
+Humboldt,2025-08-04,2025-08-11,0,0,0.1042650965142394,Logistic Regression,0.26,True Negative
+Imperial,2025-08-04,2025-08-11,0,0,0.1488048382638309,Logistic Regression,0.26,True Negative
+Inyo,2025-08-04,2025-08-11,0,1,0.2662563598341386,Logistic Regression,0.26,False Positive
+Kern,2025-08-04,2025-08-11,1,1,0.9281932612873142,Logistic Regression,0.26,True Positive
+Kings,2025-08-04,2025-08-11,1,0,0.2111155727753892,Logistic Regression,0.26,False Negative
+Lassen,2025-08-04,2025-08-11,0,1,0.3089064977214846,Logistic Regression,0.26,False Positive
+Los Angeles,2025-08-04,2025-08-11,1,0,0.2289038714401707,Logistic Regression,0.26,False Negative
+Marin,2025-08-04,2025-08-11,0,0,0.0066556608213133,Logistic Regression,0.26,True Negative
+Mendocino,2025-08-04,2025-08-11,0,1,0.4073550338567628,Logistic Regression,0.26,False Positive
+Modoc,2025-08-04,2025-08-11,1,0,0.2585912202730866,Logistic Regression,0.26,False Negative
+Monterey,2025-08-04,2025-08-11,0,1,0.3407864186162836,Logistic Regression,0.26,False Positive
+Napa,2025-08-04,2025-08-11,0,0,0.0314481295956855,Logistic Regression,0.26,True Negative
+Orange,2025-08-04,2025-08-11,0,0,0.034058979952049,Logistic Regression,0.26,True Negative
+Placer,2025-08-04,2025-08-11,0,0,0.2007000033468443,Logistic Regression,0.26,True Negative
+Plumas,2025-08-04,2025-08-11,0,0,0.0828188336556646,Logistic Regression,0.26,True Negative
+Riverside,2025-08-04,2025-08-11,0,1,0.7141457797953805,Logistic Regression,0.26,False Positive
+Sacramento,2025-08-04,2025-08-11,0,0,0.1422806846585254,Logistic Regression,0.26,True Negative
+San Benito,2025-08-04,2025-08-11,0,1,0.2760295124750977,Logistic Regression,0.26,False Positive
+San Bernardino,2025-08-04,2025-08-11,0,1,0.5595327567913224,Logistic Regression,0.26,False Positive
+San Diego,2025-08-04,2025-08-11,0,1,0.5907499035758469,Logistic Regression,0.26,False Positive
+San Joaquin,2025-08-04,2025-08-11,0,0,0.1586936956571954,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-08-04,2025-08-11,0,1,0.7028544776640746,Logistic Regression,0.26,False Positive
+San Mateo,2025-08-04,2025-08-11,0,0,0.0075190894755415,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-08-04,2025-08-11,0,1,0.4344528360093478,Logistic Regression,0.26,False Positive
+Santa Clara,2025-08-04,2025-08-11,0,0,0.0883555355097095,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-08-04,2025-08-11,0,0,0.0077994291348186,Logistic Regression,0.26,True Negative
+Shasta,2025-08-04,2025-08-11,0,1,0.4126293426554462,Logistic Regression,0.26,False Positive
+Siskiyou,2025-08-04,2025-08-11,1,1,0.5991147494392718,Logistic Regression,0.26,True Positive
+Solano,2025-08-04,2025-08-11,0,0,0.0099540375242823,Logistic Regression,0.26,True Negative
+Sonoma,2025-08-04,2025-08-11,0,0,0.0317325989989582,Logistic Regression,0.26,True Negative
+Stanislaus,2025-08-04,2025-08-11,0,0,0.1828367323445257,Logistic Regression,0.26,True Negative
+Sutter,2025-08-04,2025-08-11,0,0,0.0112471308632322,Logistic Regression,0.26,True Negative
+Tehama,2025-08-04,2025-08-11,0,1,0.3720213172509217,Logistic Regression,0.26,False Positive
+Tulare,2025-08-04,2025-08-11,0,1,0.2998166313731299,Logistic Regression,0.26,False Positive
+Ventura,2025-08-04,2025-08-11,0,1,0.3498385160723768,Logistic Regression,0.26,False Positive
+Yolo,2025-08-04,2025-08-11,0,0,0.0106731557633691,Logistic Regression,0.26,True Negative
+Yuba,2025-08-04,2025-08-11,0,1,0.3372710931832432,Logistic Regression,0.26,False Positive
+Alameda,2025-08-11,2025-08-18,0,0,0.0802434119982147,Logistic Regression,0.26,True Negative
+Alpine,2025-08-11,2025-08-18,0,0,0.0103219115129461,Logistic Regression,0.26,True Negative
+Amador,2025-08-11,2025-08-18,0,0,0.0741155315151483,Logistic Regression,0.26,True Negative
+Butte,2025-08-11,2025-08-18,0,1,0.4348370313576332,Logistic Regression,0.26,False Positive
+Colusa,2025-08-11,2025-08-18,0,0,0.0435388138657136,Logistic Regression,0.26,True Negative
+Contra Costa,2025-08-11,2025-08-18,0,0,0.133848599710489,Logistic Regression,0.26,True Negative
+Del Norte,2025-08-11,2025-08-18,0,0,0.0503073284308737,Logistic Regression,0.26,True Negative
+El Dorado,2025-08-11,2025-08-18,1,1,0.3029995833507067,Logistic Regression,0.26,True Positive
+Fresno,2025-08-11,2025-08-18,1,1,0.6121974697662391,Logistic Regression,0.26,True Positive
+Humboldt,2025-08-11,2025-08-18,0,0,0.0883876597773133,Logistic Regression,0.26,True Negative
+Imperial,2025-08-11,2025-08-18,0,0,0.1140565924182866,Logistic Regression,0.26,True Negative
+Inyo,2025-08-11,2025-08-18,0,0,0.1421704789222812,Logistic Regression,0.26,True Negative
+Kern,2025-08-11,2025-08-18,1,1,0.9166976946101824,Logistic Regression,0.26,True Positive
+Kings,2025-08-11,2025-08-18,0,0,0.1610593840730917,Logistic Regression,0.26,True Negative
+Lassen,2025-08-11,2025-08-18,1,0,0.2127020429501743,Logistic Regression,0.26,False Negative
+Los Angeles,2025-08-11,2025-08-18,0,0,0.2027690851273711,Logistic Regression,0.26,True Negative
+Marin,2025-08-11,2025-08-18,0,0,0.0041802206332293,Logistic Regression,0.26,True Negative
+Mendocino,2025-08-11,2025-08-18,1,1,0.3053174253835805,Logistic Regression,0.26,True Positive
+Modoc,2025-08-11,2025-08-18,0,0,0.212940399229526,Logistic Regression,0.26,True Negative
+Monterey,2025-08-11,2025-08-18,0,0,0.2299538801133777,Logistic Regression,0.26,True Negative
+Napa,2025-08-11,2025-08-18,1,0,0.0241308745653894,Logistic Regression,0.26,False Negative
+Orange,2025-08-11,2025-08-18,1,0,0.0314228285038282,Logistic Regression,0.26,False Negative
+Placer,2025-08-11,2025-08-18,0,0,0.1564871460007598,Logistic Regression,0.26,True Negative
+Plumas,2025-08-11,2025-08-18,0,0,0.0522732703319803,Logistic Regression,0.26,True Negative
+Riverside,2025-08-11,2025-08-18,1,1,0.6150992130176965,Logistic Regression,0.26,True Positive
+Sacramento,2025-08-11,2025-08-18,0,0,0.0755034242760651,Logistic Regression,0.26,True Negative
+San Benito,2025-08-11,2025-08-18,1,0,0.1702889206667718,Logistic Regression,0.26,False Negative
+San Bernardino,2025-08-11,2025-08-18,0,1,0.4491247483754773,Logistic Regression,0.26,False Positive
+San Diego,2025-08-11,2025-08-18,0,1,0.5295819550642192,Logistic Regression,0.26,False Positive
+San Joaquin,2025-08-11,2025-08-18,0,0,0.1159692147366657,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-08-11,2025-08-18,1,1,0.6170564323115503,Logistic Regression,0.26,True Positive
+San Mateo,2025-08-11,2025-08-18,0,0,0.0055615347041277,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-08-11,2025-08-18,1,1,0.3570250558438569,Logistic Regression,0.26,True Positive
+Santa Clara,2025-08-11,2025-08-18,0,0,0.0871794034843519,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-08-11,2025-08-18,0,0,0.0079094204696603,Logistic Regression,0.26,True Negative
+Shasta,2025-08-11,2025-08-18,1,1,0.2865681122917227,Logistic Regression,0.26,True Positive
+Siskiyou,2025-08-11,2025-08-18,1,1,0.4938176964925791,Logistic Regression,0.26,True Positive
+Solano,2025-08-11,2025-08-18,0,0,0.0058249480752941,Logistic Regression,0.26,True Negative
+Sonoma,2025-08-11,2025-08-18,0,0,0.0258643588279401,Logistic Regression,0.26,True Negative
+Stanislaus,2025-08-11,2025-08-18,0,0,0.1315896790508611,Logistic Regression,0.26,True Negative
+Sutter,2025-08-11,2025-08-18,0,0,0.0096205488103319,Logistic Regression,0.26,True Negative
+Tehama,2025-08-11,2025-08-18,0,1,0.3098907031538324,Logistic Regression,0.26,False Positive
+Tulare,2025-08-11,2025-08-18,1,1,0.2731389151645489,Logistic Regression,0.26,True Positive
+Ventura,2025-08-11,2025-08-18,0,0,0.2563198508407897,Logistic Regression,0.26,True Negative
+Yolo,2025-08-11,2025-08-18,0,0,0.0073229015099471,Logistic Regression,0.26,True Negative
+Yuba,2025-08-11,2025-08-18,1,0,0.2491767367179368,Logistic Regression,0.26,False Negative
+Alameda,2025-08-18,2025-08-25,0,0,0.0892665653633706,Logistic Regression,0.26,True Negative
+Alpine,2025-08-18,2025-08-25,0,0,0.0070927046413154,Logistic Regression,0.26,True Negative
+Amador,2025-08-18,2025-08-25,0,0,0.0817557501681114,Logistic Regression,0.26,True Negative
+Butte,2025-08-18,2025-08-25,1,1,0.5371463464337238,Logistic Regression,0.26,True Positive
+Colusa,2025-08-18,2025-08-25,0,0,0.0478970383536315,Logistic Regression,0.26,True Negative
+Contra Costa,2025-08-18,2025-08-25,0,0,0.1859543420823804,Logistic Regression,0.26,True Negative
+Del Norte,2025-08-18,2025-08-25,0,0,0.0563919113362013,Logistic Regression,0.26,True Negative
+El Dorado,2025-08-18,2025-08-25,0,1,0.3486838179473756,Logistic Regression,0.26,False Positive
+Fresno,2025-08-18,2025-08-25,1,1,0.5176370814356223,Logistic Regression,0.26,True Positive
+Humboldt,2025-08-18,2025-08-25,0,0,0.0768812938787011,Logistic Regression,0.26,True Negative
+Imperial,2025-08-18,2025-08-25,0,0,0.0703228385581132,Logistic Regression,0.26,True Negative
+Inyo,2025-08-18,2025-08-25,1,0,0.1480462011315622,Logistic Regression,0.26,False Negative
+Kern,2025-08-18,2025-08-25,1,1,0.906285640116758,Logistic Regression,0.26,True Positive
+Kings,2025-08-18,2025-08-25,0,0,0.1768474432414946,Logistic Regression,0.26,True Negative
+Lassen,2025-08-18,2025-08-25,1,0,0.1579236944390173,Logistic Regression,0.26,False Negative
+Los Angeles,2025-08-18,2025-08-25,0,1,0.260697803277317,Logistic Regression,0.26,False Positive
+Marin,2025-08-18,2025-08-25,0,0,0.0040731771395917,Logistic Regression,0.26,True Negative
+Mendocino,2025-08-18,2025-08-25,1,1,0.2797123422846309,Logistic Regression,0.26,True Positive
+Modoc,2025-08-18,2025-08-25,1,0,0.1630293865926299,Logistic Regression,0.26,False Negative
+Monterey,2025-08-18,2025-08-25,1,0,0.2188140021146583,Logistic Regression,0.26,False Negative
+Napa,2025-08-18,2025-08-25,0,0,0.0343244103241416,Logistic Regression,0.26,True Negative
+Orange,2025-08-18,2025-08-25,0,0,0.03656016131259,Logistic Regression,0.26,True Negative
+Placer,2025-08-18,2025-08-25,0,0,0.2162240352851074,Logistic Regression,0.26,True Negative
+Plumas,2025-08-18,2025-08-25,1,0,0.0274040294415292,Logistic Regression,0.26,False Negative
+Riverside,2025-08-18,2025-08-25,0,1,0.697808383971112,Logistic Regression,0.26,False Positive
+Sacramento,2025-08-18,2025-08-25,0,0,0.0727070447901298,Logistic Regression,0.26,True Negative
+San Benito,2025-08-18,2025-08-25,1,0,0.2213496981152739,Logistic Regression,0.26,False Negative
+San Bernardino,2025-08-18,2025-08-25,0,1,0.3280945051326052,Logistic Regression,0.26,False Positive
+San Diego,2025-08-18,2025-08-25,0,1,0.565331171415505,Logistic Regression,0.26,False Positive
+San Joaquin,2025-08-18,2025-08-25,0,0,0.1407025158017385,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-08-18,2025-08-25,1,1,0.7065353446846632,Logistic Regression,0.26,True Positive
+San Mateo,2025-08-18,2025-08-25,0,0,0.0047418205556093,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-08-18,2025-08-25,0,1,0.4307648498482119,Logistic Regression,0.26,False Positive
+Santa Clara,2025-08-18,2025-08-25,0,0,0.1046864227192276,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-08-18,2025-08-25,0,0,0.0119266750394341,Logistic Regression,0.26,True Negative
+Shasta,2025-08-18,2025-08-25,1,1,0.3074995392038502,Logistic Regression,0.26,True Positive
+Siskiyou,2025-08-18,2025-08-25,1,1,0.6028019897470653,Logistic Regression,0.26,True Positive
+Solano,2025-08-18,2025-08-25,0,0,0.0076204851442096,Logistic Regression,0.26,True Negative
+Sonoma,2025-08-18,2025-08-25,0,0,0.0298565374336229,Logistic Regression,0.26,True Negative
+Stanislaus,2025-08-18,2025-08-25,0,0,0.167585565887225,Logistic Regression,0.26,True Negative
+Sutter,2025-08-18,2025-08-25,0,0,0.0093723146404429,Logistic Regression,0.26,True Negative
+Tehama,2025-08-18,2025-08-25,1,1,0.3162442658250739,Logistic Regression,0.26,True Positive
+Tulare,2025-08-18,2025-08-25,0,1,0.2738139216939766,Logistic Regression,0.26,False Positive
+Ventura,2025-08-18,2025-08-25,0,1,0.2890723008488614,Logistic Regression,0.26,False Positive
+Yolo,2025-08-18,2025-08-25,0,0,0.0100366549435668,Logistic Regression,0.26,True Negative
+Yuba,2025-08-18,2025-08-25,0,1,0.3405776521279179,Logistic Regression,0.26,False Positive
+Alameda,2025-08-25,2025-09-01,0,0,0.0473963126008924,Logistic Regression,0.26,True Negative
+Alpine,2025-08-25,2025-09-01,0,0,0.0011862157413336,Logistic Regression,0.26,True Negative
+Amador,2025-08-25,2025-09-01,1,0,0.0433643503441006,Logistic Regression,0.26,False Negative
+Butte,2025-08-25,2025-09-01,1,1,0.299309755312054,Logistic Regression,0.26,True Positive
+Colusa,2025-08-25,2025-09-01,0,0,0.0242398814770563,Logistic Regression,0.26,True Negative
+Contra Costa,2025-08-25,2025-09-01,0,0,0.0935346958564492,Logistic Regression,0.26,True Negative
+Del Norte,2025-08-25,2025-09-01,0,0,0.028041967127583,Logistic Regression,0.26,True Negative
+El Dorado,2025-08-25,2025-09-01,1,0,0.1883019694516528,Logistic Regression,0.26,False Negative
+Fresno,2025-08-25,2025-09-01,1,1,0.3386686268445059,Logistic Regression,0.26,True Positive
+Humboldt,2025-08-25,2025-09-01,0,0,0.0285771502520702,Logistic Regression,0.26,True Negative
+Imperial,2025-08-25,2025-09-01,0,0,0.027776152859271,Logistic Regression,0.26,True Negative
+Inyo,2025-08-25,2025-09-01,0,0,0.0374936417828223,Logistic Regression,0.26,True Negative
+Kern,2025-08-25,2025-09-01,1,1,0.8056156579308819,Logistic Regression,0.26,True Positive
+Kings,2025-08-25,2025-09-01,1,0,0.0949707413176068,Logistic Regression,0.26,False Negative
+Lassen,2025-08-25,2025-09-01,0,0,0.0814789677400589,Logistic Regression,0.26,True Negative
+Los Angeles,2025-08-25,2025-09-01,0,0,0.1103463760502748,Logistic Regression,0.26,True Negative
+Marin,2025-08-25,2025-09-01,0,0,0.002578043545908,Logistic Regression,0.26,True Negative
+Mendocino,2025-08-25,2025-09-01,0,0,0.2061346764943132,Logistic Regression,0.26,True Negative
+Modoc,2025-08-25,2025-09-01,1,0,0.0505051962491757,Logistic Regression,0.26,False Negative
+Monterey,2025-08-25,2025-09-01,1,0,0.1456105981174763,Logistic Regression,0.26,False Negative
+Napa,2025-08-25,2025-09-01,0,0,0.0153003156007083,Logistic Regression,0.26,True Negative
+Orange,2025-08-25,2025-09-01,0,0,0.0167374420264556,Logistic Regression,0.26,True Negative
+Placer,2025-08-25,2025-09-01,0,0,0.1053591541794021,Logistic Regression,0.26,True Negative
+Plumas,2025-08-25,2025-09-01,0,0,0.0079899136953615,Logistic Regression,0.26,True Negative
+Riverside,2025-08-25,2025-09-01,1,1,0.4369503959745435,Logistic Regression,0.26,True Positive
+Sacramento,2025-08-25,2025-09-01,1,0,0.0444372600075868,Logistic Regression,0.26,False Negative
+San Benito,2025-08-25,2025-09-01,0,0,0.1133059288995562,Logistic Regression,0.26,True Negative
+San Bernardino,2025-08-25,2025-09-01,1,0,0.2030569621561221,Logistic Regression,0.26,False Negative
+San Diego,2025-08-25,2025-09-01,1,1,0.4704657894265187,Logistic Regression,0.26,True Positive
+San Joaquin,2025-08-25,2025-09-01,0,0,0.0544170392471859,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-08-25,2025-09-01,0,1,0.4323547202631075,Logistic Regression,0.26,False Positive
+San Mateo,2025-08-25,2025-09-01,0,0,0.0025955663902696,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-08-25,2025-09-01,1,0,0.2339490929436795,Logistic Regression,0.26,False Negative
+Santa Clara,2025-08-25,2025-09-01,0,0,0.0433074656640681,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-08-25,2025-09-01,0,0,0.0049723954852614,Logistic Regression,0.26,True Negative
+Shasta,2025-08-25,2025-09-01,1,0,0.1167844330576994,Logistic Regression,0.26,False Negative
+Siskiyou,2025-08-25,2025-09-01,1,0,0.224292266641515,Logistic Regression,0.26,False Negative
+Solano,2025-08-25,2025-09-01,0,0,0.0037174288210511,Logistic Regression,0.26,True Negative
+Sonoma,2025-08-25,2025-09-01,0,0,0.0119658462115167,Logistic Regression,0.26,True Negative
+Stanislaus,2025-08-25,2025-09-01,1,0,0.0734988634617194,Logistic Regression,0.26,False Negative
+Sutter,2025-08-25,2025-09-01,0,0,0.0037382648852636,Logistic Regression,0.26,True Negative
+Tehama,2025-08-25,2025-09-01,1,0,0.1499969173803367,Logistic Regression,0.26,False Negative
+Tulare,2025-08-25,2025-09-01,0,0,0.15033878081167,Logistic Regression,0.26,True Negative
+Ventura,2025-08-25,2025-09-01,1,0,0.1891670999705418,Logistic Regression,0.26,False Negative
+Yolo,2025-08-25,2025-09-01,0,0,0.0036992847354704,Logistic Regression,0.26,True Negative
+Yuba,2025-08-25,2025-09-01,0,0,0.1829002724544116,Logistic Regression,0.26,True Negative
+Alameda,2025-09-01,2025-09-08,0,0,0.048195897420152,Logistic Regression,0.26,True Negative
+Alpine,2025-09-01,2025-09-08,0,0,0.0019295768543622,Logistic Regression,0.26,True Negative
+Amador,2025-09-01,2025-09-08,0,0,0.0376077198461076,Logistic Regression,0.26,True Negative
+Butte,2025-09-01,2025-09-08,0,0,0.2343210761883165,Logistic Regression,0.26,True Negative
+Colusa,2025-09-01,2025-09-08,0,0,0.0209992387672072,Logistic Regression,0.26,True Negative
+Contra Costa,2025-09-01,2025-09-08,0,0,0.055191433671897,Logistic Regression,0.26,True Negative
+Del Norte,2025-09-01,2025-09-08,0,0,0.0291985505010873,Logistic Regression,0.26,True Negative
+El Dorado,2025-09-01,2025-09-08,0,0,0.1279098226635142,Logistic Regression,0.26,True Negative
+Fresno,2025-09-01,2025-09-08,0,1,0.3637486921459312,Logistic Regression,0.26,False Positive
+Humboldt,2025-09-01,2025-09-08,0,0,0.0436503417027994,Logistic Regression,0.26,True Negative
+Imperial,2025-09-01,2025-09-08,0,0,0.019704009007168,Logistic Regression,0.26,True Negative
+Inyo,2025-09-01,2025-09-08,0,0,0.0478860400067075,Logistic Regression,0.26,True Negative
+Kern,2025-09-01,2025-09-08,1,1,0.8009537720993829,Logistic Regression,0.26,True Positive
+Kings,2025-09-01,2025-09-08,0,0,0.0767645326380355,Logistic Regression,0.26,True Negative
+Lassen,2025-09-01,2025-09-08,0,0,0.070087043890944,Logistic Regression,0.26,True Negative
+Los Angeles,2025-09-01,2025-09-08,0,0,0.0941459598461029,Logistic Regression,0.26,True Negative
+Marin,2025-09-01,2025-09-08,0,0,0.0022362600616301,Logistic Regression,0.26,True Negative
+Mendocino,2025-09-01,2025-09-08,0,0,0.1559469550543544,Logistic Regression,0.26,True Negative
+Modoc,2025-09-01,2025-09-08,0,0,0.0751580194343876,Logistic Regression,0.26,True Negative
+Monterey,2025-09-01,2025-09-08,0,0,0.1120942201777012,Logistic Regression,0.26,True Negative
+Napa,2025-09-01,2025-09-08,0,0,0.0095870136822691,Logistic Regression,0.26,True Negative
+Orange,2025-09-01,2025-09-08,0,0,0.011934590155121,Logistic Regression,0.26,True Negative
+Placer,2025-09-01,2025-09-08,0,0,0.0920166794835287,Logistic Regression,0.26,True Negative
+Plumas,2025-09-01,2025-09-08,0,0,0.0142344253157529,Logistic Regression,0.26,True Negative
+Riverside,2025-09-01,2025-09-08,0,1,0.3775768378603861,Logistic Regression,0.26,False Positive
+Sacramento,2025-09-01,2025-09-08,0,0,0.0334440399275734,Logistic Regression,0.26,True Negative
+San Benito,2025-09-01,2025-09-08,0,0,0.0842763543327758,Logistic Regression,0.26,True Negative
+San Bernardino,2025-09-01,2025-09-08,0,0,0.1844641925950643,Logistic Regression,0.26,True Negative
+San Diego,2025-09-01,2025-09-08,1,1,0.5427990682339312,Logistic Regression,0.26,True Positive
+San Joaquin,2025-09-01,2025-09-08,0,0,0.0432714896438168,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-09-01,2025-09-08,0,1,0.3880543618802579,Logistic Regression,0.26,False Positive
+San Mateo,2025-09-01,2025-09-08,0,0,0.0021346245990158,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-09-01,2025-09-08,0,0,0.150832694177392,Logistic Regression,0.26,True Negative
+Santa Clara,2025-09-01,2025-09-08,0,0,0.0381202414317378,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-09-01,2025-09-08,0,0,0.0029126901987712,Logistic Regression,0.26,True Negative
+Shasta,2025-09-01,2025-09-08,1,0,0.0766686615475901,Logistic Regression,0.26,False Negative
+Siskiyou,2025-09-01,2025-09-08,0,1,0.2932519204504184,Logistic Regression,0.26,False Positive
+Solano,2025-09-01,2025-09-08,0,0,0.0027576765115712,Logistic Regression,0.26,True Negative
+Sonoma,2025-09-01,2025-09-08,0,0,0.0096132802002225,Logistic Regression,0.26,True Negative
+Stanislaus,2025-09-01,2025-09-08,0,0,0.0623304081494204,Logistic Regression,0.26,True Negative
+Sutter,2025-09-01,2025-09-08,0,0,0.0033515250321113,Logistic Regression,0.26,True Negative
+Tehama,2025-09-01,2025-09-08,1,0,0.1620248896367974,Logistic Regression,0.26,False Negative
+Tulare,2025-09-01,2025-09-08,0,0,0.1311117128681869,Logistic Regression,0.26,True Negative
+Ventura,2025-09-01,2025-09-08,0,0,0.1553506043622591,Logistic Regression,0.26,True Negative
+Yolo,2025-09-01,2025-09-08,0,0,0.0032353080688502,Logistic Regression,0.26,True Negative
+Yuba,2025-09-01,2025-09-08,0,0,0.1161510118113926,Logistic Regression,0.26,True Negative
+Alameda,2025-09-08,2025-09-15,0,0,0.0364752872725916,Logistic Regression,0.26,True Negative
+Alpine,2025-09-08,2025-09-15,0,0,0.0019323917268784,Logistic Regression,0.26,True Negative
+Amador,2025-09-08,2025-09-15,0,0,0.0159386079967322,Logistic Regression,0.26,True Negative
+Butte,2025-09-08,2025-09-15,0,0,0.1844462562434597,Logistic Regression,0.26,True Negative
+Colusa,2025-09-08,2025-09-15,0,0,0.0167185106940249,Logistic Regression,0.26,True Negative
+Contra Costa,2025-09-08,2025-09-15,0,0,0.0513722677895214,Logistic Regression,0.26,True Negative
+Del Norte,2025-09-08,2025-09-15,0,0,0.0147649170827794,Logistic Regression,0.26,True Negative
+El Dorado,2025-09-08,2025-09-15,1,0,0.0598139320188592,Logistic Regression,0.26,False Negative
+Fresno,2025-09-08,2025-09-15,0,1,0.3111224631010949,Logistic Regression,0.26,False Positive
+Humboldt,2025-09-08,2025-09-15,0,0,0.034365259993964,Logistic Regression,0.26,True Negative
+Imperial,2025-09-08,2025-09-15,0,0,0.0511692257372383,Logistic Regression,0.26,True Negative
+Inyo,2025-09-08,2025-09-15,0,0,0.0590068295004843,Logistic Regression,0.26,True Negative
+Kern,2025-09-08,2025-09-15,1,1,0.7307460549419716,Logistic Regression,0.26,True Positive
+Kings,2025-09-08,2025-09-15,0,0,0.0564602121685928,Logistic Regression,0.26,True Negative
+Lassen,2025-09-08,2025-09-15,0,0,0.0691108707745238,Logistic Regression,0.26,True Negative
+Los Angeles,2025-09-08,2025-09-15,0,0,0.0674005344520244,Logistic Regression,0.26,True Negative
+Marin,2025-09-08,2025-09-15,0,0,0.0019318779378936,Logistic Regression,0.26,True Negative
+Mendocino,2025-09-08,2025-09-15,1,0,0.0941022322597191,Logistic Regression,0.26,False Negative
+Modoc,2025-09-08,2025-09-15,0,0,0.0355018856273754,Logistic Regression,0.26,True Negative
+Monterey,2025-09-08,2025-09-15,0,0,0.1032256733369674,Logistic Regression,0.26,True Negative
+Napa,2025-09-08,2025-09-15,0,0,0.0069971612650937,Logistic Regression,0.26,True Negative
+Orange,2025-09-08,2025-09-15,0,0,0.0095554035648377,Logistic Regression,0.26,True Negative
+Placer,2025-09-08,2025-09-15,0,0,0.0617966362057416,Logistic Regression,0.26,True Negative
+Plumas,2025-09-08,2025-09-15,0,0,0.0103667724834966,Logistic Regression,0.26,True Negative
+Riverside,2025-09-08,2025-09-15,0,1,0.3491902308011658,Logistic Regression,0.26,False Positive
+Sacramento,2025-09-08,2025-09-15,0,0,0.0180215287911944,Logistic Regression,0.26,True Negative
+San Benito,2025-09-08,2025-09-15,0,0,0.0776540772122057,Logistic Regression,0.26,True Negative
+San Bernardino,2025-09-08,2025-09-15,0,0,0.2247123222978056,Logistic Regression,0.26,True Negative
+San Diego,2025-09-08,2025-09-15,0,1,0.469239081238033,Logistic Regression,0.26,False Positive
+San Joaquin,2025-09-08,2025-09-15,0,0,0.0321853289443893,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-09-08,2025-09-15,0,1,0.3264407144906809,Logistic Regression,0.26,False Positive
+San Mateo,2025-09-08,2025-09-15,0,0,0.002402068625822,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-09-08,2025-09-15,0,0,0.1268965238818252,Logistic Regression,0.26,True Negative
+Santa Clara,2025-09-08,2025-09-15,0,0,0.0313790347778239,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-09-08,2025-09-15,0,0,0.0024202147784915,Logistic Regression,0.26,True Negative
+Shasta,2025-09-08,2025-09-15,0,0,0.0705749506795977,Logistic Regression,0.26,True Negative
+Siskiyou,2025-09-08,2025-09-15,1,0,0.141685786908125,Logistic Regression,0.26,False Negative
+Solano,2025-09-08,2025-09-15,0,0,0.0018222782730813,Logistic Regression,0.26,True Negative
+Sonoma,2025-09-08,2025-09-15,0,0,0.0081727663761469,Logistic Regression,0.26,True Negative
+Stanislaus,2025-09-08,2025-09-15,0,0,0.045352079291585,Logistic Regression,0.26,True Negative
+Sutter,2025-09-08,2025-09-15,0,0,0.0022353683458502,Logistic Regression,0.26,True Negative
+Tehama,2025-09-08,2025-09-15,0,0,0.1117193636003485,Logistic Regression,0.26,True Negative
+Tulare,2025-09-08,2025-09-15,1,0,0.0743711380101595,Logistic Regression,0.26,False Negative
+Ventura,2025-09-08,2025-09-15,0,0,0.1450896920352021,Logistic Regression,0.26,True Negative
+Yolo,2025-09-08,2025-09-15,0,0,0.0023802085075479,Logistic Regression,0.26,True Negative
+Yuba,2025-09-08,2025-09-15,0,0,0.0793133876006709,Logistic Regression,0.26,True Negative
+Alameda,2025-09-15,2025-09-22,0,0,0.0529997715007845,Logistic Regression,0.26,True Negative
+Alpine,2025-09-15,2025-09-22,0,0,0.0024471285088719,Logistic Regression,0.26,True Negative
+Amador,2025-09-15,2025-09-22,0,0,0.0322138978550565,Logistic Regression,0.26,True Negative
+Butte,2025-09-15,2025-09-22,0,0,0.2432805718024229,Logistic Regression,0.26,True Negative
+Colusa,2025-09-15,2025-09-22,0,0,0.0227184453215558,Logistic Regression,0.26,True Negative
+Contra Costa,2025-09-15,2025-09-22,0,0,0.0918202193495437,Logistic Regression,0.26,True Negative
+Del Norte,2025-09-15,2025-09-22,0,0,0.0295350475887634,Logistic Regression,0.26,True Negative
+El Dorado,2025-09-15,2025-09-22,1,0,0.0993494640879476,Logistic Regression,0.26,False Negative
+Fresno,2025-09-15,2025-09-22,1,1,0.3197009528202024,Logistic Regression,0.26,True Positive
+Humboldt,2025-09-15,2025-09-22,0,0,0.0437618647564411,Logistic Regression,0.26,True Negative
+Imperial,2025-09-15,2025-09-22,0,0,0.0107088591987886,Logistic Regression,0.26,True Negative
+Inyo,2025-09-15,2025-09-22,0,0,0.0536698200165046,Logistic Regression,0.26,True Negative
+Kern,2025-09-15,2025-09-22,1,1,0.7220048528934075,Logistic Regression,0.26,True Positive
+Kings,2025-09-15,2025-09-22,0,0,0.0384664720400932,Logistic Regression,0.26,True Negative
+Lassen,2025-09-15,2025-09-22,0,0,0.0971428549386982,Logistic Regression,0.26,True Negative
+Los Angeles,2025-09-15,2025-09-22,0,0,0.0790387068485543,Logistic Regression,0.26,True Negative
+Marin,2025-09-15,2025-09-22,0,0,0.0027669960898417,Logistic Regression,0.26,True Negative
+Mendocino,2025-09-15,2025-09-22,1,0,0.1687872904612138,Logistic Regression,0.26,False Negative
+Modoc,2025-09-15,2025-09-22,0,0,0.0960002134141191,Logistic Regression,0.26,True Negative
+Monterey,2025-09-15,2025-09-22,0,0,0.1324803024242703,Logistic Regression,0.26,True Negative
+Napa,2025-09-15,2025-09-22,0,0,0.0099589446919228,Logistic Regression,0.26,True Negative
+Orange,2025-09-15,2025-09-22,0,0,0.0084129911065996,Logistic Regression,0.26,True Negative
+Placer,2025-09-15,2025-09-22,0,0,0.1034791679586107,Logistic Regression,0.26,True Negative
+Plumas,2025-09-15,2025-09-22,0,0,0.0203019413862891,Logistic Regression,0.26,True Negative
+Riverside,2025-09-15,2025-09-22,0,1,0.3668291609392043,Logistic Regression,0.26,False Positive
+Sacramento,2025-09-15,2025-09-22,0,0,0.0318206932511339,Logistic Regression,0.26,True Negative
+San Benito,2025-09-15,2025-09-22,0,0,0.0852369883289041,Logistic Regression,0.26,True Negative
+San Bernardino,2025-09-15,2025-09-22,1,0,0.1352804805394142,Logistic Regression,0.26,False Negative
+San Diego,2025-09-15,2025-09-22,0,1,0.4765573748337938,Logistic Regression,0.26,False Positive
+San Joaquin,2025-09-15,2025-09-22,0,0,0.0540481795168139,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-09-15,2025-09-22,0,1,0.4174391518570132,Logistic Regression,0.26,False Positive
+San Mateo,2025-09-15,2025-09-22,0,0,0.001932126981437,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-09-15,2025-09-22,0,0,0.1579052551776827,Logistic Regression,0.26,True Negative
+Santa Clara,2025-09-15,2025-09-22,0,0,0.0308305028313055,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-09-15,2025-09-22,0,0,0.0033689409088992,Logistic Regression,0.26,True Negative
+Shasta,2025-09-15,2025-09-22,0,0,0.1130120659409107,Logistic Regression,0.26,True Negative
+Siskiyou,2025-09-15,2025-09-22,0,1,0.2926447805820231,Logistic Regression,0.26,False Positive
+Solano,2025-09-15,2025-09-22,0,0,0.0032513746405263,Logistic Regression,0.26,True Negative
+Sonoma,2025-09-15,2025-09-22,0,0,0.0112924142682026,Logistic Regression,0.26,True Negative
+Stanislaus,2025-09-15,2025-09-22,0,0,0.0662320505293764,Logistic Regression,0.26,True Negative
+Sutter,2025-09-15,2025-09-22,0,0,0.0031910275308082,Logistic Regression,0.26,True Negative
+Tehama,2025-09-15,2025-09-22,0,0,0.1938378717091801,Logistic Regression,0.26,True Negative
+Tulare,2025-09-15,2025-09-22,0,0,0.0841090774491395,Logistic Regression,0.26,True Negative
+Ventura,2025-09-15,2025-09-22,0,0,0.1265708656165248,Logistic Regression,0.26,True Negative
+Yolo,2025-09-15,2025-09-22,0,0,0.0036491721430981,Logistic Regression,0.26,True Negative
+Yuba,2025-09-15,2025-09-22,0,0,0.1235698804560346,Logistic Regression,0.26,True Negative
+Alameda,2025-09-22,2025-09-29,0,0,0.0626658268184856,Logistic Regression,0.26,True Negative
+Alpine,2025-09-22,2025-09-29,0,0,0.0023670669816783,Logistic Regression,0.26,True Negative
+Amador,2025-09-22,2025-09-29,0,0,0.0264963439373253,Logistic Regression,0.26,True Negative
+Butte,2025-09-22,2025-09-29,0,0,0.1992122006750461,Logistic Regression,0.26,True Negative
+Colusa,2025-09-22,2025-09-29,0,0,0.0156107895506838,Logistic Regression,0.26,True Negative
+Contra Costa,2025-09-22,2025-09-29,0,0,0.0531006299267175,Logistic Regression,0.26,True Negative
+Del Norte,2025-09-22,2025-09-29,0,0,0.0241862853938968,Logistic Regression,0.26,True Negative
+El Dorado,2025-09-22,2025-09-29,0,0,0.1056391560010382,Logistic Regression,0.26,True Negative
+Fresno,2025-09-22,2025-09-29,0,0,0.1458685084424996,Logistic Regression,0.26,True Negative
+Humboldt,2025-09-22,2025-09-29,0,0,0.0416323809580781,Logistic Regression,0.26,True Negative
+Imperial,2025-09-22,2025-09-29,0,0,0.0310673895926273,Logistic Regression,0.26,True Negative
+Inyo,2025-09-22,2025-09-29,0,0,0.0498567946686064,Logistic Regression,0.26,True Negative
+Kern,2025-09-22,2025-09-29,1,1,0.7058425396387878,Logistic Regression,0.26,True Positive
+Kings,2025-09-22,2025-09-29,0,0,0.0488602256042274,Logistic Regression,0.26,True Negative
+Lassen,2025-09-22,2025-09-29,0,0,0.123737476025964,Logistic Regression,0.26,True Negative
+Los Angeles,2025-09-22,2025-09-29,0,0,0.0949821514578111,Logistic Regression,0.26,True Negative
+Marin,2025-09-22,2025-09-29,0,0,0.0022388509204309,Logistic Regression,0.26,True Negative
+Mendocino,2025-09-22,2025-09-29,0,0,0.1641635079258702,Logistic Regression,0.26,True Negative
+Modoc,2025-09-22,2025-09-29,0,0,0.0954041088923905,Logistic Regression,0.26,True Negative
+Monterey,2025-09-22,2025-09-29,0,0,0.1114233455308448,Logistic Regression,0.26,True Negative
+Napa,2025-09-22,2025-09-29,0,0,0.0096820972170506,Logistic Regression,0.26,True Negative
+Orange,2025-09-22,2025-09-29,0,0,0.0094675866251655,Logistic Regression,0.26,True Negative
+Placer,2025-09-22,2025-09-29,0,0,0.089089583681984,Logistic Regression,0.26,True Negative
+Plumas,2025-09-22,2025-09-29,0,0,0.0205916170049466,Logistic Regression,0.26,True Negative
+Riverside,2025-09-22,2025-09-29,0,1,0.3266193537929229,Logistic Regression,0.26,False Positive
+Sacramento,2025-09-22,2025-09-29,1,0,0.0250687382041983,Logistic Regression,0.26,False Negative
+San Benito,2025-09-22,2025-09-29,0,0,0.0554678515564348,Logistic Regression,0.26,True Negative
+San Bernardino,2025-09-22,2025-09-29,0,0,0.1311283111828592,Logistic Regression,0.26,True Negative
+San Diego,2025-09-22,2025-09-29,0,1,0.4679868720055261,Logistic Regression,0.26,False Positive
+San Joaquin,2025-09-22,2025-09-29,0,0,0.035054720863941,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-09-22,2025-09-29,0,1,0.3025159043533271,Logistic Regression,0.26,False Positive
+San Mateo,2025-09-22,2025-09-29,0,0,0.002060771751294,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-09-22,2025-09-29,0,0,0.0874826464233374,Logistic Regression,0.26,True Negative
+Santa Clara,2025-09-22,2025-09-29,0,0,0.0235234947443917,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-09-22,2025-09-29,0,0,0.0036542295525222,Logistic Regression,0.26,True Negative
+Shasta,2025-09-22,2025-09-29,0,0,0.1366258519084888,Logistic Regression,0.26,True Negative
+Siskiyou,2025-09-22,2025-09-29,0,1,0.3059990141176633,Logistic Regression,0.26,False Positive
+Solano,2025-09-22,2025-09-29,0,0,0.0021821265843389,Logistic Regression,0.26,True Negative
+Sonoma,2025-09-22,2025-09-29,0,0,0.0106063479585279,Logistic Regression,0.26,True Negative
+Stanislaus,2025-09-22,2025-09-29,0,0,0.0525034801230899,Logistic Regression,0.26,True Negative
+Sutter,2025-09-22,2025-09-29,0,0,0.002635725808838,Logistic Regression,0.26,True Negative
+Tehama,2025-09-22,2025-09-29,0,0,0.1515489817145747,Logistic Regression,0.26,True Negative
+Tulare,2025-09-22,2025-09-29,0,0,0.0673500241767958,Logistic Regression,0.26,True Negative
+Ventura,2025-09-22,2025-09-29,0,0,0.1663260020792726,Logistic Regression,0.26,True Negative
+Yolo,2025-09-22,2025-09-29,0,0,0.0021798558135036,Logistic Regression,0.26,True Negative
+Yuba,2025-09-22,2025-09-29,0,0,0.1044791557128068,Logistic Regression,0.26,True Negative
+Alameda,2025-09-29,2025-10-06,0,0,0.0145040609691386,Logistic Regression,0.26,True Negative
+Alpine,2025-09-29,2025-10-06,0,0,0.0005225193517177,Logistic Regression,0.26,True Negative
+Amador,2025-09-29,2025-10-06,0,0,0.003770704684569,Logistic Regression,0.26,True Negative
+Butte,2025-09-29,2025-10-06,0,0,0.043410775632457,Logistic Regression,0.26,True Negative
+Colusa,2025-09-29,2025-10-06,0,0,0.0052331040986386,Logistic Regression,0.26,True Negative
+Contra Costa,2025-09-29,2025-10-06,0,0,0.0163387441678316,Logistic Regression,0.26,True Negative
+Del Norte,2025-09-29,2025-10-06,0,0,0.003874379596882,Logistic Regression,0.26,True Negative
+El Dorado,2025-09-29,2025-10-06,0,0,0.0058908011946896,Logistic Regression,0.26,True Negative
+Fresno,2025-09-29,2025-10-06,0,0,0.0983571359971877,Logistic Regression,0.26,True Negative
+Humboldt,2025-09-29,2025-10-06,0,0,0.008925285666441,Logistic Regression,0.26,True Negative
+Imperial,2025-09-29,2025-10-06,0,0,0.017251845135696,Logistic Regression,0.26,True Negative
+Inyo,2025-09-29,2025-10-06,0,0,0.0224010900751247,Logistic Regression,0.26,True Negative
+Kern,2025-09-29,2025-10-06,1,1,0.4638000026158783,Logistic Regression,0.26,True Positive
+Kings,2025-09-29,2025-10-06,0,0,0.016245837724538,Logistic Regression,0.26,True Negative
+Lassen,2025-09-29,2025-10-06,0,0,0.018993001113365,Logistic Regression,0.26,True Negative
+Los Angeles,2025-09-29,2025-10-06,1,0,0.0444458324203499,Logistic Regression,0.26,False Negative
+Marin,2025-09-29,2025-10-06,0,0,0.0011122260586232,Logistic Regression,0.26,True Negative
+Mendocino,2025-09-29,2025-10-06,1,0,0.0441646809457605,Logistic Regression,0.26,False Negative
+Modoc,2025-09-29,2025-10-06,0,0,0.0068190914361747,Logistic Regression,0.26,True Negative
+Monterey,2025-09-29,2025-10-06,0,0,0.0617582332077926,Logistic Regression,0.26,True Negative
+Napa,2025-09-29,2025-10-06,0,0,0.0030430738612114,Logistic Regression,0.26,True Negative
+Orange,2025-09-29,2025-10-06,0,0,0.0040819977717792,Logistic Regression,0.26,True Negative
+Placer,2025-09-29,2025-10-06,0,0,0.0102713809187585,Logistic Regression,0.26,True Negative
+Plumas,2025-09-29,2025-10-06,0,0,0.0027495675068246,Logistic Regression,0.26,True Negative
+Riverside,2025-09-29,2025-10-06,0,0,0.1718246137284138,Logistic Regression,0.26,True Negative
+Sacramento,2025-09-29,2025-10-06,0,0,0.0031443395330236,Logistic Regression,0.26,True Negative
+San Benito,2025-09-29,2025-10-06,0,0,0.0405994725208604,Logistic Regression,0.26,True Negative
+San Bernardino,2025-09-29,2025-10-06,1,0,0.1078125950554418,Logistic Regression,0.26,False Negative
+San Diego,2025-09-29,2025-10-06,1,0,0.2542937379961759,Logistic Regression,0.26,False Negative
+San Joaquin,2025-09-29,2025-10-06,0,0,0.0099841761082276,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-09-29,2025-10-06,1,0,0.174744625677325,Logistic Regression,0.26,False Negative
+San Mateo,2025-09-29,2025-10-06,1,0,0.0004446690912093,Logistic Regression,0.26,False Negative
+Santa Barbara,2025-09-29,2025-10-06,0,0,0.054560375537259,Logistic Regression,0.26,True Negative
+Santa Clara,2025-09-29,2025-10-06,0,0,0.0130200372243208,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-09-29,2025-10-06,0,0,0.0007130651780121,Logistic Regression,0.26,True Negative
+Shasta,2025-09-29,2025-10-06,0,0,0.016930247427694,Logistic Regression,0.26,True Negative
+Siskiyou,2025-09-29,2025-10-06,0,0,0.085768737291956,Logistic Regression,0.26,True Negative
+Solano,2025-09-29,2025-10-06,0,0,0.0007297500400458,Logistic Regression,0.26,True Negative
+Sonoma,2025-09-29,2025-10-06,0,0,0.0025099261289937,Logistic Regression,0.26,True Negative
+Stanislaus,2025-09-29,2025-10-06,0,0,0.0166516104945121,Logistic Regression,0.26,True Negative
+Sutter,2025-09-29,2025-10-06,0,0,0.0007054043295857,Logistic Regression,0.26,True Negative
+Tehama,2025-09-29,2025-10-06,1,0,0.0231768912653047,Logistic Regression,0.26,False Negative
+Tulare,2025-09-29,2025-10-06,0,0,0.0304732874020044,Logistic Regression,0.26,True Negative
+Ventura,2025-09-29,2025-10-06,0,0,0.0735438952341392,Logistic Regression,0.26,True Negative
+Yolo,2025-09-29,2025-10-06,0,0,0.0009545495542635,Logistic Regression,0.26,True Negative
+Yuba,2025-09-29,2025-10-06,0,0,0.0136251664554782,Logistic Regression,0.26,True Negative
+Alameda,2025-10-06,2025-10-13,0,0,0.0220131059176056,Logistic Regression,0.26,True Negative
+Alpine,2025-10-06,2025-10-13,0,0,0.0007649594434278,Logistic Regression,0.26,True Negative
+Amador,2025-10-06,2025-10-13,0,0,0.0097150443152274,Logistic Regression,0.26,True Negative
+Butte,2025-10-06,2025-10-13,0,0,0.0878783509407205,Logistic Regression,0.26,True Negative
+Colusa,2025-10-06,2025-10-13,0,0,0.005766611787654,Logistic Regression,0.26,True Negative
+Contra Costa,2025-10-06,2025-10-13,0,0,0.0253585816409283,Logistic Regression,0.26,True Negative
+Del Norte,2025-10-06,2025-10-13,0,0,0.0090717679932929,Logistic Regression,0.26,True Negative
+El Dorado,2025-10-06,2025-10-13,0,0,0.0391640513995961,Logistic Regression,0.26,True Negative
+Fresno,2025-10-06,2025-10-13,0,0,0.1344627656528686,Logistic Regression,0.26,True Negative
+Humboldt,2025-10-06,2025-10-13,0,0,0.0095172867197871,Logistic Regression,0.26,True Negative
+Imperial,2025-10-06,2025-10-13,0,0,0.0157827035496625,Logistic Regression,0.26,True Negative
+Inyo,2025-10-06,2025-10-13,0,0,0.0249612751826748,Logistic Regression,0.26,True Negative
+Kern,2025-10-06,2025-10-13,0,1,0.4891567285708148,Logistic Regression,0.26,False Positive
+Kings,2025-10-06,2025-10-13,0,0,0.0207667226558292,Logistic Regression,0.26,True Negative
+Lassen,2025-10-06,2025-10-13,0,0,0.018606752929083,Logistic Regression,0.26,True Negative
+Los Angeles,2025-10-06,2025-10-13,0,0,0.0537106508415531,Logistic Regression,0.26,True Negative
+Marin,2025-10-06,2025-10-13,0,0,0.0013768301115711,Logistic Regression,0.26,True Negative
+Mendocino,2025-10-06,2025-10-13,0,0,0.0555713064252712,Logistic Regression,0.26,True Negative
+Modoc,2025-10-06,2025-10-13,0,0,0.0204253439722311,Logistic Regression,0.26,True Negative
+Monterey,2025-10-06,2025-10-13,0,0,0.064338290412818,Logistic Regression,0.26,True Negative
+Napa,2025-10-06,2025-10-13,0,0,0.0046039694077538,Logistic Regression,0.26,True Negative
+Orange,2025-10-06,2025-10-13,0,0,0.0045117601393657,Logistic Regression,0.26,True Negative
+Placer,2025-10-06,2025-10-13,0,0,0.0308730127741576,Logistic Regression,0.26,True Negative
+Plumas,2025-10-06,2025-10-13,0,0,0.0049288455705874,Logistic Regression,0.26,True Negative
+Riverside,2025-10-06,2025-10-13,0,0,0.2105126949055701,Logistic Regression,0.26,True Negative
+Sacramento,2025-10-06,2025-10-13,0,0,0.0101584398200388,Logistic Regression,0.26,True Negative
+San Benito,2025-10-06,2025-10-13,0,0,0.0392170129682017,Logistic Regression,0.26,True Negative
+San Bernardino,2025-10-06,2025-10-13,0,0,0.0942875500850417,Logistic Regression,0.26,True Negative
+San Diego,2025-10-06,2025-10-13,0,1,0.2991455171446337,Logistic Regression,0.26,False Positive
+San Joaquin,2025-10-06,2025-10-13,0,0,0.0151850505986035,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-10-06,2025-10-13,0,0,0.1657110435724482,Logistic Regression,0.26,True Negative
+San Mateo,2025-10-06,2025-10-13,0,0,0.0010912844238464,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-10-06,2025-10-13,0,0,0.0597683296301653,Logistic Regression,0.26,True Negative
+Santa Clara,2025-10-06,2025-10-13,0,0,0.0151488768324602,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-10-06,2025-10-13,0,0,0.0014030078999443,Logistic Regression,0.26,True Negative
+Shasta,2025-10-06,2025-10-13,0,0,0.0306167756660394,Logistic Regression,0.26,True Negative
+Siskiyou,2025-10-06,2025-10-13,0,0,0.0717793073420745,Logistic Regression,0.26,True Negative
+Solano,2025-10-06,2025-10-13,0,0,0.0008217229008259,Logistic Regression,0.26,True Negative
+Sonoma,2025-10-06,2025-10-13,0,0,0.0042009786456111,Logistic Regression,0.26,True Negative
+Stanislaus,2025-10-06,2025-10-13,0,0,0.0236084253517312,Logistic Regression,0.26,True Negative
+Sutter,2025-10-06,2025-10-13,0,0,0.0011657680914308,Logistic Regression,0.26,True Negative
+Tehama,2025-10-06,2025-10-13,0,0,0.0555030351271471,Logistic Regression,0.26,True Negative
+Tulare,2025-10-06,2025-10-13,0,0,0.0358684261283131,Logistic Regression,0.26,True Negative
+Ventura,2025-10-06,2025-10-13,0,0,0.0832852546944012,Logistic Regression,0.26,True Negative
+Yolo,2025-10-06,2025-10-13,0,0,0.0012075287944276,Logistic Regression,0.26,True Negative
+Yuba,2025-10-06,2025-10-13,0,0,0.0465934367344319,Logistic Regression,0.26,True Negative
+Alameda,2025-10-13,2025-10-20,0,0,0.0082807383129123,Logistic Regression,0.26,True Negative
+Alpine,2025-10-13,2025-10-20,0,0,0.000375709453526,Logistic Regression,0.26,True Negative
+Amador,2025-10-13,2025-10-20,0,0,0.0066519998950759,Logistic Regression,0.26,True Negative
+Butte,2025-10-13,2025-10-20,0,0,0.0368278961944412,Logistic Regression,0.26,True Negative
+Colusa,2025-10-13,2025-10-20,0,0,0.0041281277332004,Logistic Regression,0.26,True Negative
+Contra Costa,2025-10-13,2025-10-20,0,0,0.0132075654841171,Logistic Regression,0.26,True Negative
+Del Norte,2025-10-13,2025-10-20,0,0,0.0047481962719752,Logistic Regression,0.26,True Negative
+El Dorado,2025-10-13,2025-10-20,0,0,0.0143082201484717,Logistic Regression,0.26,True Negative
+Fresno,2025-10-13,2025-10-20,0,0,0.0405458989648781,Logistic Regression,0.26,True Negative
+Humboldt,2025-10-13,2025-10-20,0,0,0.0086610880114851,Logistic Regression,0.26,True Negative
+Imperial,2025-10-13,2025-10-20,0,0,0.0148615234767516,Logistic Regression,0.26,True Negative
+Inyo,2025-10-13,2025-10-20,0,0,0.0125933233572143,Logistic Regression,0.26,True Negative
+Kern,2025-10-13,2025-10-20,1,0,0.2370242740995498,Logistic Regression,0.26,False Negative
+Kings,2025-10-13,2025-10-20,0,0,0.0072361056395036,Logistic Regression,0.26,True Negative
+Lassen,2025-10-13,2025-10-20,0,0,0.0221162782705438,Logistic Regression,0.26,True Negative
+Los Angeles,2025-10-13,2025-10-20,0,0,0.0125567488878221,Logistic Regression,0.26,True Negative
+Marin,2025-10-13,2025-10-20,0,0,0.0006328526508005,Logistic Regression,0.26,True Negative
+Mendocino,2025-10-13,2025-10-20,1,0,0.032643575961571,Logistic Regression,0.26,False Negative
+Modoc,2025-10-13,2025-10-20,0,0,0.0255517391295839,Logistic Regression,0.26,True Negative
+Monterey,2025-10-13,2025-10-20,0,0,0.0338312618560665,Logistic Regression,0.26,True Negative
+Napa,2025-10-13,2025-10-20,0,0,0.0025270802903305,Logistic Regression,0.26,True Negative
+Orange,2025-10-13,2025-10-20,0,0,0.0015567016845262,Logistic Regression,0.26,True Negative
+Placer,2025-10-13,2025-10-20,0,0,0.0158148560705397,Logistic Regression,0.26,True Negative
+Plumas,2025-10-13,2025-10-20,0,0,0.0031265604539603,Logistic Regression,0.26,True Negative
+Riverside,2025-10-13,2025-10-20,0,0,0.1515636862358759,Logistic Regression,0.26,True Negative
+Sacramento,2025-10-13,2025-10-20,0,0,0.0045210880565014,Logistic Regression,0.26,True Negative
+San Benito,2025-10-13,2025-10-20,0,0,0.0212086403490373,Logistic Regression,0.26,True Negative
+San Bernardino,2025-10-13,2025-10-20,0,0,0.0607560342783007,Logistic Regression,0.26,True Negative
+San Diego,2025-10-13,2025-10-20,0,0,0.2342200966349646,Logistic Regression,0.26,True Negative
+San Joaquin,2025-10-13,2025-10-20,0,0,0.0035612928559482,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-10-13,2025-10-20,0,0,0.0670688255162723,Logistic Regression,0.26,True Negative
+San Mateo,2025-10-13,2025-10-20,0,0,0.000496500320741,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-10-13,2025-10-20,0,0,0.0093653941512222,Logistic Regression,0.26,True Negative
+Santa Clara,2025-10-13,2025-10-20,0,0,0.0082136794378762,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-10-13,2025-10-20,0,0,0.0005049711786944,Logistic Regression,0.26,True Negative
+Shasta,2025-10-13,2025-10-20,0,0,0.0471924269621637,Logistic Regression,0.26,True Negative
+Siskiyou,2025-10-13,2025-10-20,0,0,0.0686051573173049,Logistic Regression,0.26,True Negative
+Solano,2025-10-13,2025-10-20,0,0,0.0007018682912265,Logistic Regression,0.26,True Negative
+Sonoma,2025-10-13,2025-10-20,0,0,0.0017753427221623,Logistic Regression,0.26,True Negative
+Stanislaus,2025-10-13,2025-10-20,0,0,0.0067311673381224,Logistic Regression,0.26,True Negative
+Sutter,2025-10-13,2025-10-20,0,0,0.0006263572024021,Logistic Regression,0.26,True Negative
+Tehama,2025-10-13,2025-10-20,0,0,0.0345764830030507,Logistic Regression,0.26,True Negative
+Tulare,2025-10-13,2025-10-20,0,0,0.0092830752075154,Logistic Regression,0.26,True Negative
+Ventura,2025-10-13,2025-10-20,1,0,0.0470906304915505,Logistic Regression,0.26,False Negative
+Yolo,2025-10-13,2025-10-20,0,0,0.0001846089835838,Logistic Regression,0.26,True Negative
+Yuba,2025-10-13,2025-10-20,0,0,0.0157172086105725,Logistic Regression,0.26,True Negative
+Alameda,2025-10-20,2025-10-27,0,0,0.0203709142970948,Logistic Regression,0.26,True Negative
+Alpine,2025-10-20,2025-10-27,0,0,0.0003673972713155,Logistic Regression,0.26,True Negative
+Amador,2025-10-20,2025-10-27,0,0,0.0068790158791542,Logistic Regression,0.26,True Negative
+Butte,2025-10-20,2025-10-27,0,0,0.0502395523963353,Logistic Regression,0.26,True Negative
+Colusa,2025-10-20,2025-10-27,0,0,0.0037671074704211,Logistic Regression,0.26,True Negative
+Contra Costa,2025-10-20,2025-10-27,0,0,0.0129150558333884,Logistic Regression,0.26,True Negative
+Del Norte,2025-10-20,2025-10-27,0,0,0.0025134316217311,Logistic Regression,0.26,True Negative
+El Dorado,2025-10-20,2025-10-27,0,0,0.0206574443714671,Logistic Regression,0.26,True Negative
+Fresno,2025-10-20,2025-10-27,0,0,0.1105073093176212,Logistic Regression,0.26,True Negative
+Humboldt,2025-10-20,2025-10-27,0,0,0.0101681169850206,Logistic Regression,0.26,True Negative
+Imperial,2025-10-20,2025-10-27,0,0,0.0228079203643509,Logistic Regression,0.26,True Negative
+Inyo,2025-10-20,2025-10-27,0,0,0.0242575059741892,Logistic Regression,0.26,True Negative
+Kern,2025-10-20,2025-10-27,0,1,0.4496870889985759,Logistic Regression,0.26,False Positive
+Kings,2025-10-20,2025-10-27,0,0,0.0170705093100922,Logistic Regression,0.26,True Negative
+Lassen,2025-10-20,2025-10-27,0,0,0.016111677563039,Logistic Regression,0.26,True Negative
+Los Angeles,2025-10-20,2025-10-27,0,0,0.0436782852557333,Logistic Regression,0.26,True Negative
+Marin,2025-10-20,2025-10-27,0,0,0.0008720552866356,Logistic Regression,0.26,True Negative
+Mendocino,2025-10-20,2025-10-27,0,0,0.046245641790989,Logistic Regression,0.26,True Negative
+Modoc,2025-10-20,2025-10-27,0,0,0.0150823599444121,Logistic Regression,0.26,True Negative
+Monterey,2025-10-20,2025-10-27,0,0,0.0541285601424877,Logistic Regression,0.26,True Negative
+Napa,2025-10-20,2025-10-27,0,0,0.0037469392927389,Logistic Regression,0.26,True Negative
+Orange,2025-10-20,2025-10-27,0,0,0.0042319080231946,Logistic Regression,0.26,True Negative
+Placer,2025-10-20,2025-10-27,0,0,0.0189018361233428,Logistic Regression,0.26,True Negative
+Plumas,2025-10-20,2025-10-27,0,0,0.0044096333315287,Logistic Regression,0.26,True Negative
+Riverside,2025-10-20,2025-10-27,0,0,0.2370763519997477,Logistic Regression,0.26,True Negative
+Sacramento,2025-10-20,2025-10-27,0,0,0.0064575805970107,Logistic Regression,0.26,True Negative
+San Benito,2025-10-20,2025-10-27,0,0,0.0393334655097361,Logistic Regression,0.26,True Negative
+San Bernardino,2025-10-20,2025-10-27,0,0,0.1237214400348466,Logistic Regression,0.26,True Negative
+San Diego,2025-10-20,2025-10-27,1,1,0.3104782696324558,Logistic Regression,0.26,True Positive
+San Joaquin,2025-10-20,2025-10-27,0,0,0.011869385653531,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-10-20,2025-10-27,0,0,0.1572706498531579,Logistic Regression,0.26,True Negative
+San Mateo,2025-10-20,2025-10-27,0,0,0.0009649541506458,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-10-20,2025-10-27,1,0,0.0570505055577347,Logistic Regression,0.26,False Negative
+Santa Clara,2025-10-20,2025-10-27,0,0,0.0127376221320263,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-10-20,2025-10-27,0,0,0.0010272493796,Logistic Regression,0.26,True Negative
+Shasta,2025-10-20,2025-10-27,0,0,0.0127882154909911,Logistic Regression,0.26,True Negative
+Siskiyou,2025-10-20,2025-10-27,0,0,0.053001297114068,Logistic Regression,0.26,True Negative
+Solano,2025-10-20,2025-10-27,0,0,0.0005356799167495,Logistic Regression,0.26,True Negative
+Sonoma,2025-10-20,2025-10-27,0,0,0.0027558556566555,Logistic Regression,0.26,True Negative
+Stanislaus,2025-10-20,2025-10-27,0,0,0.0180828316794111,Logistic Regression,0.26,True Negative
+Sutter,2025-10-20,2025-10-27,0,0,0.0007944680203723,Logistic Regression,0.26,True Negative
+Tehama,2025-10-20,2025-10-27,1,0,0.0223423187204383,Logistic Regression,0.26,False Negative
+Tulare,2025-10-20,2025-10-27,0,0,0.0249852202551114,Logistic Regression,0.26,True Negative
+Ventura,2025-10-20,2025-10-27,0,0,0.0732648496698907,Logistic Regression,0.26,True Negative
+Yolo,2025-10-20,2025-10-27,0,0,0.0007310620763278,Logistic Regression,0.26,True Negative
+Yuba,2025-10-20,2025-10-27,0,0,0.0199001339266065,Logistic Regression,0.26,True Negative
+Alameda,2025-10-27,2025-11-03,0,0,0.0121735039157064,Logistic Regression,0.26,True Negative
+Alpine,2025-10-27,2025-11-03,0,0,0.0008397765971567,Logistic Regression,0.26,True Negative
+Amador,2025-10-27,2025-11-03,0,0,0.0054745974234202,Logistic Regression,0.26,True Negative
+Butte,2025-10-27,2025-11-03,0,0,0.0467639523598426,Logistic Regression,0.26,True Negative
+Colusa,2025-10-27,2025-11-03,0,0,0.0036649043652631,Logistic Regression,0.26,True Negative
+Contra Costa,2025-10-27,2025-11-03,0,0,0.0125514041842941,Logistic Regression,0.26,True Negative
+Del Norte,2025-10-27,2025-11-03,0,0,0.0030396159953153,Logistic Regression,0.26,True Negative
+El Dorado,2025-10-27,2025-11-03,0,0,0.0227645541906003,Logistic Regression,0.26,True Negative
+Fresno,2025-10-27,2025-11-03,0,0,0.0626982256509527,Logistic Regression,0.26,True Negative
+Humboldt,2025-10-27,2025-11-03,0,0,0.009417083028999,Logistic Regression,0.26,True Negative
+Imperial,2025-10-27,2025-11-03,1,0,0.0105258622463037,Logistic Regression,0.26,False Negative
+Inyo,2025-10-27,2025-11-03,0,0,0.0231887034367328,Logistic Regression,0.26,True Negative
+Kern,2025-10-27,2025-11-03,0,1,0.2998906640279851,Logistic Regression,0.26,False Positive
+Kings,2025-10-27,2025-11-03,0,0,0.0079757484322962,Logistic Regression,0.26,True Negative
+Lassen,2025-10-27,2025-11-03,0,0,0.0197894554481304,Logistic Regression,0.26,True Negative
+Los Angeles,2025-10-27,2025-11-03,0,0,0.0324951210246098,Logistic Regression,0.26,True Negative
+Marin,2025-10-27,2025-11-03,0,0,0.0007340870533423,Logistic Regression,0.26,True Negative
+Mendocino,2025-10-27,2025-11-03,0,0,0.0374671226304674,Logistic Regression,0.26,True Negative
+Modoc,2025-10-27,2025-11-03,0,0,0.0170569323256255,Logistic Regression,0.26,True Negative
+Monterey,2025-10-27,2025-11-03,0,0,0.0627153958606738,Logistic Regression,0.26,True Negative
+Napa,2025-10-27,2025-11-03,0,0,0.0024365791319482,Logistic Regression,0.26,True Negative
+Orange,2025-10-27,2025-11-03,0,0,0.0029567399845152,Logistic Regression,0.26,True Negative
+Placer,2025-10-27,2025-11-03,0,0,0.0130934712776554,Logistic Regression,0.26,True Negative
+Plumas,2025-10-27,2025-11-03,0,0,0.0041343685770226,Logistic Regression,0.26,True Negative
+Riverside,2025-10-27,2025-11-03,0,0,0.1958588607016662,Logistic Regression,0.26,True Negative
+Sacramento,2025-10-27,2025-11-03,0,0,0.0046275989322389,Logistic Regression,0.26,True Negative
+San Benito,2025-10-27,2025-11-03,0,0,0.0324924887097078,Logistic Regression,0.26,True Negative
+San Bernardino,2025-10-27,2025-11-03,0,0,0.1160388360703289,Logistic Regression,0.26,True Negative
+San Diego,2025-10-27,2025-11-03,1,0,0.2400022277446819,Logistic Regression,0.26,False Negative
+San Joaquin,2025-10-27,2025-11-03,0,0,0.0067886688479183,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-10-27,2025-11-03,0,0,0.0729086679445658,Logistic Regression,0.26,True Negative
+San Mateo,2025-10-27,2025-11-03,0,0,0.0004558711563099,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-10-27,2025-11-03,0,0,0.0393542922542835,Logistic Regression,0.26,True Negative
+Santa Clara,2025-10-27,2025-11-03,0,0,0.0072970035684693,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-10-27,2025-11-03,0,0,0.0010581694929616,Logistic Regression,0.26,True Negative
+Shasta,2025-10-27,2025-11-03,0,0,0.0225410699552957,Logistic Regression,0.26,True Negative
+Siskiyou,2025-10-27,2025-11-03,0,0,0.0572435231264883,Logistic Regression,0.26,True Negative
+Solano,2025-10-27,2025-11-03,0,0,0.0004642545922629,Logistic Regression,0.26,True Negative
+Sonoma,2025-10-27,2025-11-03,0,0,0.0024966899019207,Logistic Regression,0.26,True Negative
+Stanislaus,2025-10-27,2025-11-03,0,0,0.0104032715193958,Logistic Regression,0.26,True Negative
+Sutter,2025-10-27,2025-11-03,0,0,0.0004945851125217,Logistic Regression,0.26,True Negative
+Tehama,2025-10-27,2025-11-03,0,0,0.0345997066909744,Logistic Regression,0.26,True Negative
+Tulare,2025-10-27,2025-11-03,0,0,0.0134883922087246,Logistic Regression,0.26,True Negative
+Ventura,2025-10-27,2025-11-03,0,0,0.0548351787775004,Logistic Regression,0.26,True Negative
+Yolo,2025-10-27,2025-11-03,0,0,0.0005334713894099,Logistic Regression,0.26,True Negative
+Yuba,2025-10-27,2025-11-03,0,0,0.0177483566263644,Logistic Regression,0.26,True Negative
+Alameda,2025-11-03,2025-11-10,0,0,0.0102705241307043,Logistic Regression,0.26,True Negative
+Alpine,2025-11-03,2025-11-10,0,0,0.0001924871764667,Logistic Regression,0.26,True Negative
+Amador,2025-11-03,2025-11-10,0,0,0.0026170992063753,Logistic Regression,0.26,True Negative
+Butte,2025-11-03,2025-11-10,0,0,0.0228157195209917,Logistic Regression,0.26,True Negative
+Colusa,2025-11-03,2025-11-10,0,0,0.0020763392837084,Logistic Regression,0.26,True Negative
+Contra Costa,2025-11-03,2025-11-10,0,0,0.0060102959250927,Logistic Regression,0.26,True Negative
+Del Norte,2025-11-03,2025-11-10,0,0,0.0004911874315186,Logistic Regression,0.26,True Negative
+El Dorado,2025-11-03,2025-11-10,0,0,0.0088033506912742,Logistic Regression,0.26,True Negative
+Fresno,2025-11-03,2025-11-10,0,0,0.0518747430175386,Logistic Regression,0.26,True Negative
+Humboldt,2025-11-03,2025-11-10,0,0,0.0006463281077861,Logistic Regression,0.26,True Negative
+Imperial,2025-11-03,2025-11-10,0,0,0.0090892815734873,Logistic Regression,0.26,True Negative
+Inyo,2025-11-03,2025-11-10,0,0,0.0157984729406238,Logistic Regression,0.26,True Negative
+Kern,2025-11-03,2025-11-10,1,1,0.3213808925679732,Logistic Regression,0.26,True Positive
+Kings,2025-11-03,2025-11-10,0,0,0.0086757854218375,Logistic Regression,0.26,True Negative
+Lassen,2025-11-03,2025-11-10,0,0,0.0051902426904096,Logistic Regression,0.26,True Negative
+Los Angeles,2025-11-03,2025-11-10,0,0,0.0171547921897977,Logistic Regression,0.26,True Negative
+Marin,2025-11-03,2025-11-10,0,0,0.0002233280988788,Logistic Regression,0.26,True Negative
+Mendocino,2025-11-03,2025-11-10,0,0,0.0085576634430484,Logistic Regression,0.26,True Negative
+Modoc,2025-11-03,2025-11-10,0,0,0.0067085825712283,Logistic Regression,0.26,True Negative
+Monterey,2025-11-03,2025-11-10,0,0,0.0405352111702455,Logistic Regression,0.26,True Negative
+Napa,2025-11-03,2025-11-10,0,0,0.0007447737684291,Logistic Regression,0.26,True Negative
+Orange,2025-11-03,2025-11-10,0,0,0.0021841184850726,Logistic Regression,0.26,True Negative
+Placer,2025-11-03,2025-11-10,0,0,0.0040010868762678,Logistic Regression,0.26,True Negative
+Plumas,2025-11-03,2025-11-10,0,0,0.0009683881881636,Logistic Regression,0.26,True Negative
+Riverside,2025-11-03,2025-11-10,0,0,0.1468757318970977,Logistic Regression,0.26,True Negative
+Sacramento,2025-11-03,2025-11-10,0,0,0.0023192083336257,Logistic Regression,0.26,True Negative
+San Benito,2025-11-03,2025-11-10,0,0,0.0219320505353969,Logistic Regression,0.26,True Negative
+San Bernardino,2025-11-03,2025-11-10,0,0,0.0648861534184643,Logistic Regression,0.26,True Negative
+San Diego,2025-11-03,2025-11-10,0,0,0.1958268814176327,Logistic Regression,0.26,True Negative
+San Joaquin,2025-11-03,2025-11-10,0,0,0.0054424523273625,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-11-03,2025-11-10,0,0,0.0883327195618024,Logistic Regression,0.26,True Negative
+San Mateo,2025-11-03,2025-11-10,0,0,0.000324951660511,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-11-03,2025-11-10,0,0,0.029510419462762,Logistic Regression,0.26,True Negative
+Santa Clara,2025-11-03,2025-11-10,0,0,0.0054266888866941,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-11-03,2025-11-10,0,0,0.0003879087763774,Logistic Regression,0.26,True Negative
+Shasta,2025-11-03,2025-11-10,0,0,0.0032623478196817,Logistic Regression,0.26,True Negative
+Siskiyou,2025-11-03,2025-11-10,0,0,0.0178578576976692,Logistic Regression,0.26,True Negative
+Solano,2025-11-03,2025-11-10,0,0,0.0001846430593688,Logistic Regression,0.26,True Negative
+Sonoma,2025-11-03,2025-11-10,0,0,0.0009150746530903,Logistic Regression,0.26,True Negative
+Stanislaus,2025-11-03,2025-11-10,0,0,0.0089206630512505,Logistic Regression,0.26,True Negative
+Sutter,2025-11-03,2025-11-10,0,0,0.0002195699467725,Logistic Regression,0.26,True Negative
+Tehama,2025-11-03,2025-11-10,0,0,0.0100917052363131,Logistic Regression,0.26,True Negative
+Tulare,2025-11-03,2025-11-10,0,0,0.0160759296008259,Logistic Regression,0.26,True Negative
+Ventura,2025-11-03,2025-11-10,0,0,0.0416224152304631,Logistic Regression,0.26,True Negative
+Yolo,2025-11-03,2025-11-10,0,0,0.000242773989285,Logistic Regression,0.26,True Negative
+Yuba,2025-11-03,2025-11-10,0,0,0.0052351401873797,Logistic Regression,0.26,True Negative
+Alameda,2025-11-10,2025-11-17,0,0,0.0023106360168064,Logistic Regression,0.26,True Negative
+Alpine,2025-11-10,2025-11-17,0,0,0.0001730309401824,Logistic Regression,0.26,True Negative
+Amador,2025-11-10,2025-11-17,0,0,5.651408429171115e-05,Logistic Regression,0.26,True Negative
+Butte,2025-11-10,2025-11-17,0,0,0.0096696323120834,Logistic Regression,0.26,True Negative
+Colusa,2025-11-10,2025-11-17,0,0,0.0008984987782554,Logistic Regression,0.26,True Negative
+Contra Costa,2025-11-10,2025-11-17,0,0,0.003110644017507,Logistic Regression,0.26,True Negative
+Del Norte,2025-11-10,2025-11-17,0,0,0.0008762528991087,Logistic Regression,0.26,True Negative
+El Dorado,2025-11-10,2025-11-17,0,0,0.0002404104607873,Logistic Regression,0.26,True Negative
+Fresno,2025-11-10,2025-11-17,0,0,0.0223505196860579,Logistic Regression,0.26,True Negative
+Humboldt,2025-11-10,2025-11-17,0,0,0.0013719250415246,Logistic Regression,0.26,True Negative
+Imperial,2025-11-10,2025-11-17,0,0,0.0064650964223523,Logistic Regression,0.26,True Negative
+Inyo,2025-11-10,2025-11-17,0,0,0.0066090405077983,Logistic Regression,0.26,True Negative
+Kern,2025-11-10,2025-11-17,0,0,0.1270511815464602,Logistic Regression,0.26,True Negative
+Kings,2025-11-10,2025-11-17,0,0,0.0015383419049771,Logistic Regression,0.26,True Negative
+Lassen,2025-11-10,2025-11-17,0,0,0.0062987526202851,Logistic Regression,0.26,True Negative
+Los Angeles,2025-11-10,2025-11-17,0,0,0.0010699666958206,Logistic Regression,0.26,True Negative
+Marin,2025-11-10,2025-11-17,0,0,0.0001109290845466,Logistic Regression,0.26,True Negative
+Mendocino,2025-11-10,2025-11-17,0,0,0.0048433037403332,Logistic Regression,0.26,True Negative
+Modoc,2025-11-10,2025-11-17,0,0,0.0042992036109803,Logistic Regression,0.26,True Negative
+Monterey,2025-11-10,2025-11-17,0,0,0.0206644264266634,Logistic Regression,0.26,True Negative
+Napa,2025-11-10,2025-11-17,0,0,0.0004049730612389,Logistic Regression,0.26,True Negative
+Orange,2025-11-10,2025-11-17,0,0,0.0002508458131291,Logistic Regression,0.26,True Negative
+Placer,2025-11-10,2025-11-17,0,0,0.0003897264263538,Logistic Regression,0.26,True Negative
+Plumas,2025-11-10,2025-11-17,0,0,0.0007713795421165,Logistic Regression,0.26,True Negative
+Riverside,2025-11-10,2025-11-17,0,0,0.0450182312240512,Logistic Regression,0.26,True Negative
+Sacramento,2025-11-10,2025-11-17,0,0,0.0002175052850378,Logistic Regression,0.26,True Negative
+San Benito,2025-11-10,2025-11-17,0,0,0.0035374566560737,Logistic Regression,0.26,True Negative
+San Bernardino,2025-11-10,2025-11-17,0,0,0.0225905146711663,Logistic Regression,0.26,True Negative
+San Diego,2025-11-10,2025-11-17,0,0,0.0817943296464992,Logistic Regression,0.26,True Negative
+San Joaquin,2025-11-10,2025-11-17,0,0,0.0005495601882298,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-11-10,2025-11-17,0,0,0.0038586467605931,Logistic Regression,0.26,True Negative
+San Mateo,2025-11-10,2025-11-17,0,0,1.9568156321802196e-05,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-11-10,2025-11-17,0,0,0.0010931915658611,Logistic Regression,0.26,True Negative
+Santa Clara,2025-11-10,2025-11-17,0,0,0.0008457804659687,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-11-10,2025-11-17,0,0,2.5838456023775744e-05,Logistic Regression,0.26,True Negative
+Shasta,2025-11-10,2025-11-17,0,0,0.0084892960445094,Logistic Regression,0.26,True Negative
+Siskiyou,2025-11-10,2025-11-17,0,0,0.041384888007186,Logistic Regression,0.26,True Negative
+Solano,2025-11-10,2025-11-17,0,0,7.10901171476994e-05,Logistic Regression,0.26,True Negative
+Sonoma,2025-11-10,2025-11-17,0,0,0.000174886330841,Logistic Regression,0.26,True Negative
+Stanislaus,2025-11-10,2025-11-17,0,0,0.0024512702041864,Logistic Regression,0.26,True Negative
+Sutter,2025-11-10,2025-11-17,0,0,9.477959385958057e-05,Logistic Regression,0.26,True Negative
+Tehama,2025-11-10,2025-11-17,0,0,0.0029927360186328,Logistic Regression,0.26,True Negative
+Tulare,2025-11-10,2025-11-17,0,0,0.0038621927723369,Logistic Regression,0.26,True Negative
+Ventura,2025-11-10,2025-11-17,0,0,0.0009904960042514,Logistic Regression,0.26,True Negative
+Yolo,2025-11-10,2025-11-17,0,0,7.54706972827754e-05,Logistic Regression,0.26,True Negative
+Yuba,2025-11-10,2025-11-17,0,0,0.0007326067445768,Logistic Regression,0.26,True Negative
+Alameda,2025-11-17,2025-11-24,0,0,0.0039106990235361,Logistic Regression,0.26,True Negative
+Alpine,2025-11-17,2025-11-24,0,0,0.0001326727287937,Logistic Regression,0.26,True Negative
+Amador,2025-11-17,2025-11-24,0,0,0.0008705585724091,Logistic Regression,0.26,True Negative
+Butte,2025-11-17,2025-11-24,0,0,0.0130244132928905,Logistic Regression,0.26,True Negative
+Colusa,2025-11-17,2025-11-24,0,0,0.0008136796792654,Logistic Regression,0.26,True Negative
+Contra Costa,2025-11-17,2025-11-24,0,0,0.0029007836077088,Logistic Regression,0.26,True Negative
+Del Norte,2025-11-17,2025-11-24,0,0,0.001828520871372,Logistic Regression,0.26,True Negative
+El Dorado,2025-11-17,2025-11-24,0,0,0.0036435129848417,Logistic Regression,0.26,True Negative
+Fresno,2025-11-17,2025-11-24,0,0,0.0236776364662964,Logistic Regression,0.26,True Negative
+Humboldt,2025-11-17,2025-11-24,0,0,0.0021396514485548,Logistic Regression,0.26,True Negative
+Imperial,2025-11-17,2025-11-24,0,0,0.001609733919863,Logistic Regression,0.26,True Negative
+Inyo,2025-11-17,2025-11-24,0,0,0.0018064073704709,Logistic Regression,0.26,True Negative
+Kern,2025-11-17,2025-11-24,0,0,0.2495447097549914,Logistic Regression,0.26,True Negative
+Kings,2025-11-17,2025-11-24,0,0,0.0037378643549285,Logistic Regression,0.26,True Negative
+Lassen,2025-11-17,2025-11-24,0,0,0.0105262853613517,Logistic Regression,0.26,True Negative
+Los Angeles,2025-11-17,2025-11-24,0,0,0.0057834550713664,Logistic Regression,0.26,True Negative
+Marin,2025-11-17,2025-11-24,0,0,0.0001961199396375,Logistic Regression,0.26,True Negative
+Mendocino,2025-11-17,2025-11-24,0,0,0.0106817091030225,Logistic Regression,0.26,True Negative
+Modoc,2025-11-17,2025-11-24,0,0,0.008817875897112,Logistic Regression,0.26,True Negative
+Monterey,2025-11-17,2025-11-24,0,0,0.022691467485561,Logistic Regression,0.26,True Negative
+Napa,2025-11-17,2025-11-24,0,0,0.0008287399709547,Logistic Regression,0.26,True Negative
+Orange,2025-11-17,2025-11-24,0,0,0.0001846703644714,Logistic Regression,0.26,True Negative
+Placer,2025-11-17,2025-11-24,0,0,0.0037046515244102,Logistic Regression,0.26,True Negative
+Plumas,2025-11-17,2025-11-24,0,0,0.0017402289435725,Logistic Regression,0.26,True Negative
+Riverside,2025-11-17,2025-11-24,0,0,0.045102960999896,Logistic Regression,0.26,True Negative
+Sacramento,2025-11-17,2025-11-24,0,0,0.0010449974254035,Logistic Regression,0.26,True Negative
+San Benito,2025-11-17,2025-11-24,0,0,0.0102826876961733,Logistic Regression,0.26,True Negative
+San Bernardino,2025-11-17,2025-11-24,0,0,0.0148556057264059,Logistic Regression,0.26,True Negative
+San Diego,2025-11-17,2025-11-24,0,0,0.0836991282461195,Logistic Regression,0.26,True Negative
+San Joaquin,2025-11-17,2025-11-24,0,0,0.0031301067297784,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-11-17,2025-11-24,0,0,0.0219522118465691,Logistic Regression,0.26,True Negative
+San Mateo,2025-11-17,2025-11-24,0,0,0.0001533684371748,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-11-17,2025-11-24,0,0,0.0088057871559111,Logistic Regression,0.26,True Negative
+Santa Clara,2025-11-17,2025-11-24,0,0,0.0028794926180396,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-11-17,2025-11-24,0,0,0.0002375607798401,Logistic Regression,0.26,True Negative
+Shasta,2025-11-17,2025-11-24,0,0,0.0168947776841417,Logistic Regression,0.26,True Negative
+Siskiyou,2025-11-17,2025-11-24,0,0,0.033340679195795,Logistic Regression,0.26,True Negative
+Solano,2025-11-17,2025-11-24,0,0,0.0001502303115963,Logistic Regression,0.26,True Negative
+Sonoma,2025-11-17,2025-11-24,0,0,0.0016454997891746,Logistic Regression,0.26,True Negative
+Stanislaus,2025-11-17,2025-11-24,0,0,0.0039634502072866,Logistic Regression,0.26,True Negative
+Sutter,2025-11-17,2025-11-24,0,0,0.0001787629360576,Logistic Regression,0.26,True Negative
+Tehama,2025-11-17,2025-11-24,0,0,0.0099776776753317,Logistic Regression,0.26,True Negative
+Tulare,2025-11-17,2025-11-24,0,0,0.0044139850835297,Logistic Regression,0.26,True Negative
+Ventura,2025-11-17,2025-11-24,0,0,0.0137910506459552,Logistic Regression,0.26,True Negative
+Yolo,2025-11-17,2025-11-24,0,0,0.0001926554090771,Logistic Regression,0.26,True Negative
+Yuba,2025-11-17,2025-11-24,0,0,0.0041224365642931,Logistic Regression,0.26,True Negative
+Alameda,2025-11-24,2025-12-01,0,0,0.0066639384233582,Logistic Regression,0.26,True Negative
+Alpine,2025-11-24,2025-12-01,0,0,0.0004595445239862,Logistic Regression,0.26,True Negative
+Amador,2025-11-24,2025-12-01,1,0,0.001464593790688,Logistic Regression,0.26,False Negative
+Butte,2025-11-24,2025-12-01,0,0,0.0175557737900612,Logistic Regression,0.26,True Negative
+Colusa,2025-11-24,2025-12-01,0,0,0.0013622005589183,Logistic Regression,0.26,True Negative
+Contra Costa,2025-11-24,2025-12-01,0,0,0.0041043358171506,Logistic Regression,0.26,True Negative
+Del Norte,2025-11-24,2025-12-01,0,0,0.0039205465948854,Logistic Regression,0.26,True Negative
+El Dorado,2025-11-24,2025-12-01,0,0,0.0157696722584513,Logistic Regression,0.26,True Negative
+Fresno,2025-11-24,2025-12-01,0,0,0.028194483769552,Logistic Regression,0.26,True Negative
+Humboldt,2025-11-24,2025-12-01,0,0,0.0056567893129405,Logistic Regression,0.26,True Negative
+Imperial,2025-11-24,2025-12-01,0,0,0.0019953386467333,Logistic Regression,0.26,True Negative
+Inyo,2025-11-24,2025-12-01,0,0,0.0077352926723304,Logistic Regression,0.26,True Negative
+Kern,2025-11-24,2025-12-01,0,0,0.1632521910852272,Logistic Regression,0.26,True Negative
+Kings,2025-11-24,2025-12-01,0,0,0.0035290419836222,Logistic Regression,0.26,True Negative
+Lassen,2025-11-24,2025-12-01,0,0,0.0126212509191821,Logistic Regression,0.26,True Negative
+Los Angeles,2025-11-24,2025-12-01,0,0,0.0192643091465481,Logistic Regression,0.26,True Negative
+Marin,2025-11-24,2025-12-01,0,0,0.0002950545442153,Logistic Regression,0.26,True Negative
+Mendocino,2025-11-24,2025-12-01,0,0,0.0209317416635804,Logistic Regression,0.26,True Negative
+Modoc,2025-11-24,2025-12-01,0,0,0.0086749620735062,Logistic Regression,0.26,True Negative
+Monterey,2025-11-24,2025-12-01,0,0,0.0293218434161346,Logistic Regression,0.26,True Negative
+Napa,2025-11-24,2025-12-01,0,0,0.0010531438156961,Logistic Regression,0.26,True Negative
+Orange,2025-11-24,2025-12-01,0,0,0.0021725461126416,Logistic Regression,0.26,True Negative
+Placer,2025-11-24,2025-12-01,0,0,0.0042788934932322,Logistic Regression,0.26,True Negative
+Plumas,2025-11-24,2025-12-01,0,0,0.003113185100227,Logistic Regression,0.26,True Negative
+Riverside,2025-11-24,2025-12-01,0,0,0.119449537932179,Logistic Regression,0.26,True Negative
+Sacramento,2025-11-24,2025-12-01,0,0,0.0017284502193093,Logistic Regression,0.26,True Negative
+San Benito,2025-11-24,2025-12-01,0,0,0.0150944193733611,Logistic Regression,0.26,True Negative
+San Bernardino,2025-11-24,2025-12-01,0,0,0.0361728879882473,Logistic Regression,0.26,True Negative
+San Diego,2025-11-24,2025-12-01,0,0,0.2019174197772954,Logistic Regression,0.26,True Negative
+San Joaquin,2025-11-24,2025-12-01,0,0,0.0032804315346837,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-11-24,2025-12-01,0,0,0.057976315723694,Logistic Regression,0.26,True Negative
+San Mateo,2025-11-24,2025-12-01,0,0,0.0003606033055838,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-11-24,2025-12-01,0,0,0.0238245346842392,Logistic Regression,0.26,True Negative
+Santa Clara,2025-11-24,2025-12-01,0,0,0.0030899250856428,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-11-24,2025-12-01,0,0,0.0006354603018137,Logistic Regression,0.26,True Negative
+Shasta,2025-11-24,2025-12-01,0,0,0.0147467928640517,Logistic Regression,0.26,True Negative
+Siskiyou,2025-11-24,2025-12-01,0,0,0.0302205458657041,Logistic Regression,0.26,True Negative
+Solano,2025-11-24,2025-12-01,0,0,0.0001744304135115,Logistic Regression,0.26,True Negative
+Sonoma,2025-11-24,2025-12-01,0,0,0.0014357377309631,Logistic Regression,0.26,True Negative
+Stanislaus,2025-11-24,2025-12-01,0,0,0.0054770298371644,Logistic Regression,0.26,True Negative
+Sutter,2025-11-24,2025-12-01,0,0,0.0002176488917014,Logistic Regression,0.26,True Negative
+Tehama,2025-11-24,2025-12-01,0,0,0.0135728393335502,Logistic Regression,0.26,True Negative
+Tulare,2025-11-24,2025-12-01,0,0,0.0061819575801957,Logistic Regression,0.26,True Negative
+Ventura,2025-11-24,2025-12-01,1,0,0.0417940232947372,Logistic Regression,0.26,False Negative
+Yolo,2025-11-24,2025-12-01,0,0,0.0002111680543299,Logistic Regression,0.26,True Negative
+Yuba,2025-11-24,2025-12-01,0,0,0.0051270521535947,Logistic Regression,0.26,True Negative
+Alameda,2025-12-01,2025-12-08,0,0,0.0069282682153462,Logistic Regression,0.26,True Negative
+Alpine,2025-12-01,2025-12-08,0,0,0.0002195964335394,Logistic Regression,0.26,True Negative
+Amador,2025-12-01,2025-12-08,0,0,0.0015615618623442,Logistic Regression,0.26,True Negative
+Butte,2025-12-01,2025-12-08,0,0,0.0167756459434129,Logistic Regression,0.26,True Negative
+Colusa,2025-12-01,2025-12-08,0,0,0.0014563934881803,Logistic Regression,0.26,True Negative
+Contra Costa,2025-12-01,2025-12-08,0,0,0.0035083067765591,Logistic Regression,0.26,True Negative
+Del Norte,2025-12-01,2025-12-08,0,0,0.0051687881720925,Logistic Regression,0.26,True Negative
+El Dorado,2025-12-01,2025-12-08,0,0,0.0139825912160828,Logistic Regression,0.26,True Negative
+Fresno,2025-12-01,2025-12-08,0,0,0.0212207326170702,Logistic Regression,0.26,True Negative
+Humboldt,2025-12-01,2025-12-08,0,0,0.0060648403902835,Logistic Regression,0.26,True Negative
+Imperial,2025-12-01,2025-12-08,0,0,0.0021061117590135,Logistic Regression,0.26,True Negative
+Inyo,2025-12-01,2025-12-08,0,0,0.0068391857787966,Logistic Regression,0.26,True Negative
+Kern,2025-12-01,2025-12-08,0,0,0.1452622822846556,Logistic Regression,0.26,True Negative
+Kings,2025-12-01,2025-12-08,0,0,0.0033149587759756,Logistic Regression,0.26,True Negative
+Lassen,2025-12-01,2025-12-08,0,0,0.0095754803201767,Logistic Regression,0.26,True Negative
+Los Angeles,2025-12-01,2025-12-08,0,0,0.0206847379553674,Logistic Regression,0.26,True Negative
+Marin,2025-12-01,2025-12-08,0,0,0.0002948813899133,Logistic Regression,0.26,True Negative
+Mendocino,2025-12-01,2025-12-08,0,0,0.0226376087195587,Logistic Regression,0.26,True Negative
+Modoc,2025-12-01,2025-12-08,0,0,0.0081457673764023,Logistic Regression,0.26,True Negative
+Monterey,2025-12-01,2025-12-08,0,0,0.0328303847842169,Logistic Regression,0.26,True Negative
+Napa,2025-12-01,2025-12-08,0,0,0.0011292325276198,Logistic Regression,0.26,True Negative
+Orange,2025-12-01,2025-12-08,0,0,0.0016476735862473,Logistic Regression,0.26,True Negative
+Placer,2025-12-01,2025-12-08,0,0,0.0044205233477195,Logistic Regression,0.26,True Negative
+Plumas,2025-12-01,2025-12-08,0,0,0.0019156359854661,Logistic Regression,0.26,True Negative
+Riverside,2025-12-01,2025-12-08,0,0,0.105379983511815,Logistic Regression,0.26,True Negative
+Sacramento,2025-12-01,2025-12-08,0,0,0.0014419371330447,Logistic Regression,0.26,True Negative
+San Benito,2025-12-01,2025-12-08,0,0,0.0186678314613383,Logistic Regression,0.26,True Negative
+San Bernardino,2025-12-01,2025-12-08,0,0,0.0323555036345129,Logistic Regression,0.26,True Negative
+San Diego,2025-12-01,2025-12-08,0,0,0.134492573423257,Logistic Regression,0.26,True Negative
+San Joaquin,2025-12-01,2025-12-08,0,0,0.0023753155396139,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-12-01,2025-12-08,0,0,0.0629022120650716,Logistic Regression,0.26,True Negative
+San Mateo,2025-12-01,2025-12-08,0,0,0.0003585976089699,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-12-01,2025-12-08,0,0,0.0254978172679519,Logistic Regression,0.26,True Negative
+Santa Clara,2025-12-01,2025-12-08,0,0,0.003842550995329,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-12-01,2025-12-08,0,0,0.0005938538596365,Logistic Regression,0.26,True Negative
+Shasta,2025-12-01,2025-12-08,0,0,0.0107433126210755,Logistic Regression,0.26,True Negative
+Siskiyou,2025-12-01,2025-12-08,0,0,0.0226726190810118,Logistic Regression,0.26,True Negative
+Solano,2025-12-01,2025-12-08,0,0,0.0001582412340402,Logistic Regression,0.26,True Negative
+Sonoma,2025-12-01,2025-12-08,0,0,0.0013665803502372,Logistic Regression,0.26,True Negative
+Stanislaus,2025-12-01,2025-12-08,0,0,0.0040874089835215,Logistic Regression,0.26,True Negative
+Sutter,2025-12-01,2025-12-08,0,0,0.0001913777680152,Logistic Regression,0.26,True Negative
+Tehama,2025-12-01,2025-12-08,0,0,0.0130714759137061,Logistic Regression,0.26,True Negative
+Tulare,2025-12-01,2025-12-08,0,0,0.0050577081832264,Logistic Regression,0.26,True Negative
+Ventura,2025-12-01,2025-12-08,0,0,0.037078033547592,Logistic Regression,0.26,True Negative
+Yolo,2025-12-01,2025-12-08,0,0,0.0001968936509388,Logistic Regression,0.26,True Negative
+Yuba,2025-12-01,2025-12-08,0,0,0.0063989508253076,Logistic Regression,0.26,True Negative
+Alameda,2025-12-08,2025-12-15,0,0,0.0058832581372892,Logistic Regression,0.26,True Negative
+Alpine,2025-12-08,2025-12-15,0,0,0.0006675442705208,Logistic Regression,0.26,True Negative
+Amador,2025-12-08,2025-12-15,0,0,0.0016389380304023,Logistic Regression,0.26,True Negative
+Butte,2025-12-08,2025-12-15,0,0,0.0156646003725455,Logistic Regression,0.26,True Negative
+Colusa,2025-12-08,2025-12-15,0,0,0.0014024055673447,Logistic Regression,0.26,True Negative
+Contra Costa,2025-12-08,2025-12-15,0,0,0.0040695877176477,Logistic Regression,0.26,True Negative
+Del Norte,2025-12-08,2025-12-15,0,0,0.0050460203015408,Logistic Regression,0.26,True Negative
+El Dorado,2025-12-08,2025-12-15,0,0,0.019753260299309,Logistic Regression,0.26,True Negative
+Fresno,2025-12-08,2025-12-15,0,0,0.019475647041529,Logistic Regression,0.26,True Negative
+Humboldt,2025-12-08,2025-12-15,0,0,0.0060320240170975,Logistic Regression,0.26,True Negative
+Imperial,2025-12-08,2025-12-15,0,0,0.002469506619147,Logistic Regression,0.26,True Negative
+Inyo,2025-12-08,2025-12-15,0,0,0.0138908215486547,Logistic Regression,0.26,True Negative
+Kern,2025-12-08,2025-12-15,0,0,0.1577799531835724,Logistic Regression,0.26,True Negative
+Kings,2025-12-08,2025-12-15,0,0,0.0029805008553754,Logistic Regression,0.26,True Negative
+Lassen,2025-12-08,2025-12-15,0,0,0.0110338294724974,Logistic Regression,0.26,True Negative
+Los Angeles,2025-12-08,2025-12-15,0,0,0.0220785124957772,Logistic Regression,0.26,True Negative
+Marin,2025-12-08,2025-12-15,0,0,0.0002489195158493,Logistic Regression,0.26,True Negative
+Mendocino,2025-12-08,2025-12-15,0,0,0.0244327846464677,Logistic Regression,0.26,True Negative
+Modoc,2025-12-08,2025-12-15,0,0,0.012590864077152,Logistic Regression,0.26,True Negative
+Monterey,2025-12-08,2025-12-15,0,0,0.0357922961147003,Logistic Regression,0.26,True Negative
+Napa,2025-12-08,2025-12-15,0,0,0.0010596036191434,Logistic Regression,0.26,True Negative
+Orange,2025-12-08,2025-12-15,0,0,0.0021500673427828,Logistic Regression,0.26,True Negative
+Placer,2025-12-08,2025-12-15,0,0,0.0036693525068178,Logistic Regression,0.26,True Negative
+Plumas,2025-12-08,2025-12-15,0,0,0.0030396388711961,Logistic Regression,0.26,True Negative
+Riverside,2025-12-08,2025-12-15,0,0,0.1247430947949623,Logistic Regression,0.26,True Negative
+Sacramento,2025-12-08,2025-12-15,0,0,0.0015634934612765,Logistic Regression,0.26,True Negative
+San Benito,2025-12-08,2025-12-15,0,0,0.0151813629527507,Logistic Regression,0.26,True Negative
+San Bernardino,2025-12-08,2025-12-15,0,0,0.0541938612813751,Logistic Regression,0.26,True Negative
+San Diego,2025-12-08,2025-12-15,0,0,0.1789040485301861,Logistic Regression,0.26,True Negative
+San Joaquin,2025-12-08,2025-12-15,0,0,0.0026375884879506,Logistic Regression,0.26,True Negative
+San Luis Obispo,2025-12-08,2025-12-15,0,0,0.0760545051731393,Logistic Regression,0.26,True Negative
+San Mateo,2025-12-08,2025-12-15,0,0,0.0003887405311288,Logistic Regression,0.26,True Negative
+Santa Barbara,2025-12-08,2025-12-15,0,0,0.0237595824003113,Logistic Regression,0.26,True Negative
+Santa Clara,2025-12-08,2025-12-15,0,0,0.0029073018992332,Logistic Regression,0.26,True Negative
+Santa Cruz,2025-12-08,2025-12-15,0,0,0.0006699715106167,Logistic Regression,0.26,True Negative
+Shasta,2025-12-08,2025-12-15,0,0,0.0134533655261154,Logistic Regression,0.26,True Negative
+Siskiyou,2025-12-08,2025-12-15,0,0,0.0389581220670241,Logistic Regression,0.26,True Negative
+Solano,2025-12-08,2025-12-15,0,0,0.0001480807805561,Logistic Regression,0.26,True Negative
+Sonoma,2025-12-08,2025-12-15,0,0,0.001276298336187,Logistic Regression,0.26,True Negative
+Stanislaus,2025-12-08,2025-12-15,0,0,0.0042643852312195,Logistic Regression,0.26,True Negative
+Sutter,2025-12-08,2025-12-15,0,0,0.0001893431110034,Logistic Regression,0.26,True Negative
+Tehama,2025-12-08,2025-12-15,0,0,0.0135076322571901,Logistic Regression,0.26,True Negative
+Tulare,2025-12-08,2025-12-15,0,0,0.0053316110051426,Logistic Regression,0.26,True Negative
+Ventura,2025-12-08,2025-12-15,0,0,0.0345500538477009,Logistic Regression,0.26,True Negative
+Yolo,2025-12-08,2025-12-15,0,0,0.0001852498289469,Logistic Regression,0.26,True Negative
+Yuba,2025-12-08,2025-12-15,0,0,0.0049472386189821,Logistic Regression,0.26,True Negative
